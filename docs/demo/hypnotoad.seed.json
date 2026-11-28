@@ -1,0 +1,716 @@
+{
+  "project": "Гипножаба",
+  "demoWeekStartsOn": "2026-12-07",
+  "teams": [
+    {
+      "id": "city",
+      "name": "Мобильный банк"
+    },
+    {
+      "id": "winter",
+      "name": "Маскоты"
+    }
+  ],
+  "users": [
+    {
+      "id": "barsik",
+      "name": "Барсик"
+    },
+    {
+      "id": "pumpkin",
+      "name": "Тыква"
+    },
+    {
+      "id": "iris",
+      "name": "Ириска"
+    },
+    {
+      "id": "plombir",
+      "name": "Пломбир"
+    },
+    {
+      "id": "owl",
+      "name": "Сова"
+    },
+    {
+      "id": "android-dev",
+      "name": "Лупа"
+    },
+    {
+      "id": "ios-dev",
+      "name": "Пупа"
+    },
+    {
+      "id": "second-editor",
+      "name": "Бублик"
+    }
+  ],
+  "groups": [
+    {
+      "id": "design",
+      "name": "Дизайн",
+      "members": [
+        "plombir"
+      ]
+    },
+    {
+      "id": "analytics",
+      "name": "Продуктовая аналитика",
+      "members": [
+        "iris"
+      ]
+    },
+    {
+      "id": "android",
+      "name": "Android",
+      "members": [
+        "android-dev"
+      ]
+    },
+    {
+      "id": "ios",
+      "name": "iOS",
+      "members": [
+        "ios-dev"
+      ]
+    },
+    {
+      "id": "analysis",
+      "name": "Бизнес- и системный анализ",
+      "members": [
+        "pumpkin"
+      ]
+    }
+  ],
+  "roadmaps": [
+    {
+      "id": "city-q4",
+      "name": "Мобильный банк",
+      "teamId": "city",
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "roles": {
+        "barsik": "owner",
+        "pumpkin": "editor",
+        "iris": "reader",
+        "plombir": "reader",
+        "owl": "reader",
+        "android-dev": "reader",
+        "ios-dev": "reader",
+        "second-editor": "editor"
+      }
+    },
+    {
+      "id": "winter-q1",
+      "name": "Маскоты",
+      "teamId": "winter",
+      "start": "2027-01-01",
+      "end": "2027-03-31",
+      "roles": {
+        "barsik": "owner",
+        "pumpkin": "editor"
+      }
+    }
+  ],
+  "directions": [
+    {
+      "id": "first-delivery",
+      "roadmapId": "city-q4",
+      "name": "Накопления и вовлечение",
+      "goal": "Проверить влияние жабы на добровольное пополнение",
+      "businessOwnerId": "barsik",
+      "okrUrl": "https://okr.example.test/TOAD-1"
+    },
+    {
+      "id": "reliability",
+      "roadmapId": "winter-q1",
+      "name": "Развитие маскотов",
+      "goal": "Проверить новые сценарии с жабой",
+      "businessOwnerId": "barsik"
+    }
+  ],
+  "swimlanes": [
+    {
+      "id": "box",
+      "name": "Банковские эксперименты"
+    },
+    {
+      "id": "habits",
+      "name": "Продуктовые исследования"
+    },
+    {
+      "id": "quiet",
+      "name": "Маскоты"
+    }
+  ],
+  "statuses": [
+    {
+      "id": "todo",
+      "name": "Запланировано",
+      "terminal": false
+    },
+    {
+      "id": "in-progress",
+      "name": "В работе",
+      "terminal": false
+    },
+    {
+      "id": "done",
+      "name": "Готово",
+      "terminal": true
+    }
+  ],
+  "workTypes": [
+    {
+      "id": "analysis",
+      "name": "Анализ",
+      "color": "#51638C"
+    },
+    {
+      "id": "research",
+      "name": "Исследование",
+      "color": "#6952A3"
+    },
+    {
+      "id": "design",
+      "name": "Дизайн",
+      "color": "#00786B"
+    },
+    {
+      "id": "development",
+      "name": "Разработка",
+      "color": "#A65300"
+    },
+    {
+      "id": "experiment",
+      "name": "A/B-тест",
+      "color": "#3458AA"
+    }
+  ],
+  "presets": [
+    {
+      "id": "design-2",
+      "name": "Дизайн анимации",
+      "typeId": "design",
+      "durationDays": 2
+    },
+    {
+      "id": "research-3",
+      "name": "Изучить поведение клиентов",
+      "typeId": "research",
+      "durationDays": 3
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "TOAD-1",
+      "directionId": "first-delivery",
+      "swimlaneId": "box",
+      "kind": "feature",
+      "name": "Гипножаба на экране накоплений",
+      "businessOwnerId": "barsik",
+      "responsibleId": "pumpkin",
+      "start": "2026-12-01",
+      "end": "2026-12-30",
+      "priority": "major",
+      "workedThrough": false,
+      "statusId": "in-progress",
+      "jiraUrl": "https://jira.example.test/browse/TOAD-1",
+      "ideaId": "IDEA-1"
+    },
+    {
+      "id": "TOAD-2",
+      "directionId": "first-delivery",
+      "swimlaneId": "habits",
+      "kind": "research",
+      "name": "Почему вкладчики пролистывают экран накоплений",
+      "businessOwnerId": "barsik",
+      "responsibleId": "iris",
+      "start": "2026-12-11",
+      "end": "2026-12-14",
+      "priority": "normal",
+      "workedThrough": false,
+      "statusId": "in-progress"
+    },
+    {
+      "id": "TOAD-3",
+      "directionId": "reliability",
+      "swimlaneId": "quiet",
+      "kind": "feature",
+      "name": "Жаба встречает весну",
+      "businessOwnerId": "barsik",
+      "responsibleId": "pumpkin",
+      "start": "2027-01-18",
+      "end": "2027-01-22",
+      "priority": "minor",
+      "workedThrough": false,
+      "statusId": "todo"
+    },
+    {
+      "id": "TOAD-4",
+      "directionId": "first-delivery",
+      "swimlaneId": "box",
+      "kind": "feature",
+      "name": "Измерение эксперимента с жабой",
+      "businessOwnerId": "barsik",
+      "responsibleId": "pumpkin",
+      "start": "2026-12-09",
+      "end": "2026-12-30",
+      "priority": "major",
+      "workedThrough": false,
+      "statusId": "in-progress",
+      "jiraUrl": "https://jira.example.test/browse/TOAD-1",
+      "ideaId": "IDEA-1"
+    },
+    {
+      "id": "TOAD-5",
+      "directionId": "reliability",
+      "swimlaneId": "quiet",
+      "kind": "technical",
+      "name": "Рефакторинг загрузчика анимаций",
+      "businessOwnerId": "barsik",
+      "responsibleId": "pumpkin",
+      "start": "2027-01-18",
+      "end": "2027-01-22",
+      "priority": "minor",
+      "workedThrough": false,
+      "statusId": "todo",
+      "ideaId": null
+    }
+  ],
+  "works": [
+    {
+      "id": "W-1",
+      "initiativeId": "TOAD-1",
+      "stageId": "BA",
+      "name": "Описать гипотезу и ограничения показа",
+      "typeId": "analysis",
+      "views": [
+        "discovery"
+      ],
+      "statusId": "done",
+      "start": "2026-12-01",
+      "end": "2026-12-02",
+      "groupId": "analysis",
+      "assigneeId": "pumpkin",
+      "assigneeIds": [
+        "pumpkin"
+      ]
+    },
+    {
+      "id": "W-2",
+      "initiativeId": "TOAD-1",
+      "stageId": "PA",
+      "name": "Измерить исходную конверсию",
+      "typeId": "research",
+      "views": [
+        "discovery"
+      ],
+      "statusId": "done",
+      "start": "2026-12-02",
+      "end": "2026-12-04",
+      "groupId": "analytics",
+      "assigneeId": "iris",
+      "assigneeIds": [
+        "iris"
+      ]
+    },
+    {
+      "id": "W-3",
+      "initiativeId": "TOAD-1",
+      "stageId": "UX",
+      "name": "Нарисовать жабу и анимировать коронное подмигивание",
+      "typeId": "design",
+      "views": [
+        "discovery",
+        "delivery"
+      ],
+      "statusId": "in-progress",
+      "start": "2026-12-07",
+      "end": "2026-12-08",
+      "groupId": "design",
+      "assigneeId": null,
+      "assigneeIds": []
+    },
+    {
+      "id": "W-4",
+      "initiativeId": "TOAD-1",
+      "stageId": "SA",
+      "name": "Описать показ, флаг и события аналитики",
+      "typeId": "analysis",
+      "views": [
+        "discovery",
+        "delivery"
+      ],
+      "statusId": "todo",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "groupId": "analysis",
+      "assigneeId": "pumpkin",
+      "assigneeIds": [
+        "pumpkin"
+      ]
+    },
+    {
+      "id": "W-5",
+      "initiativeId": "TOAD-1",
+      "stageId": "DEV",
+      "name": "Реализовать анимацию на Android",
+      "typeId": "development",
+      "views": [
+        "delivery"
+      ],
+      "statusId": "todo",
+      "start": "2026-12-10",
+      "end": "2026-12-14",
+      "groupId": "android",
+      "assigneeId": "android-dev",
+      "assigneeIds": [
+        "android-dev"
+      ]
+    },
+    {
+      "id": "W-6",
+      "initiativeId": "TOAD-1",
+      "stageId": "DEV",
+      "name": "Реализовать анимацию на iOS",
+      "typeId": "development",
+      "views": [
+        "delivery"
+      ],
+      "statusId": "todo",
+      "start": "2026-12-10",
+      "end": "2026-12-15",
+      "groupId": "ios",
+      "assigneeId": "ios-dev",
+      "assigneeIds": [
+        "ios-dev"
+      ]
+    },
+    {
+      "id": "W-7",
+      "initiativeId": "TOAD-1",
+      "stageId": "AB-PREP",
+      "name": "Подготовить A/B-тест",
+      "typeId": "experiment",
+      "views": [
+        "discovery",
+        "delivery"
+      ],
+      "statusId": "todo",
+      "start": "2026-12-10",
+      "end": "2026-12-15",
+      "groupId": "analytics",
+      "assigneeId": "iris",
+      "assigneeIds": [
+        "iris",
+        "plombir"
+      ]
+    },
+    {
+      "id": "W-8",
+      "initiativeId": "TOAD-1",
+      "stageId": "AB-LAUNCH",
+      "name": "Запустить A/B-тест",
+      "typeId": "experiment",
+      "views": [
+        "discovery",
+        "delivery"
+      ],
+      "statusId": "todo",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "groupId": "analysis",
+      "assigneeId": "pumpkin",
+      "assigneeIds": [
+        "pumpkin"
+      ]
+    },
+    {
+      "id": "W-9",
+      "initiativeId": "TOAD-1",
+      "stageId": "AB-RESULT",
+      "name": "Собрать данные и подвести итоги A/B-теста",
+      "typeId": "experiment",
+      "views": [
+        "discovery",
+        "delivery"
+      ],
+      "statusId": "todo",
+      "start": "2026-12-17",
+      "end": "2026-12-30",
+      "groupId": "analytics",
+      "assigneeId": "iris",
+      "assigneeIds": [
+        "iris"
+      ]
+    },
+    {
+      "id": "W-10",
+      "initiativeId": "TOAD-2",
+      "stageId": "RESEARCH",
+      "name": "Изучить причины быстрого выхода с экрана",
+      "typeId": "research",
+      "views": [
+        "discovery"
+      ],
+      "statusId": "todo",
+      "start": "2026-12-11",
+      "end": "2026-12-14",
+      "groupId": "analytics",
+      "assigneeId": "iris",
+      "assigneeIds": [
+        "iris"
+      ]
+    },
+    {
+      "id": "W-11",
+      "initiativeId": "TOAD-3",
+      "stageId": "WINTER",
+      "name": "Проверить весенний образ жабы",
+      "typeId": "research",
+      "views": [
+        "discovery"
+      ],
+      "statusId": "todo",
+      "start": "2027-01-18",
+      "end": "2027-01-20",
+      "groupId": "analytics",
+      "assigneeId": null,
+      "assigneeIds": []
+    },
+    {
+      "id": "W-12",
+      "initiativeId": "TOAD-4",
+      "stageId": "MEASURE",
+      "name": "Подготовить отчёт по событиям",
+      "typeId": "experiment",
+      "views": [
+        "discovery",
+        "delivery"
+      ],
+      "statusId": "todo",
+      "start": "2026-12-17",
+      "end": "2026-12-30",
+      "groupId": "analytics",
+      "assigneeId": "iris",
+      "assigneeIds": [
+        "iris"
+      ]
+    },
+    {
+      "id": "W-13",
+      "initiativeId": "TOAD-5",
+      "stageId": "TECH",
+      "name": "Убрать повторную загрузку кадров",
+      "typeId": "development",
+      "views": [
+        "delivery"
+      ],
+      "statusId": "todo",
+      "start": "2027-01-18",
+      "end": "2027-01-20",
+      "groupId": "analytics",
+      "assigneeId": null,
+      "assigneeIds": []
+    }
+  ],
+  "dependencies": [
+    {
+      "fromWorkId": "W-1",
+      "toWorkId": "W-3",
+      "type": "finish-to-start"
+    },
+    {
+      "fromWorkId": "W-2",
+      "toWorkId": "W-3",
+      "type": "finish-to-start"
+    },
+    {
+      "fromWorkId": "W-3",
+      "toWorkId": "W-4",
+      "type": "finish-to-start"
+    },
+    {
+      "fromWorkId": "W-4",
+      "toWorkId": "W-5",
+      "type": "finish-to-start"
+    },
+    {
+      "fromWorkId": "W-4",
+      "toWorkId": "W-6",
+      "type": "finish-to-start"
+    },
+    {
+      "fromWorkId": "W-5",
+      "toWorkId": "W-8",
+      "type": "finish-to-start"
+    },
+    {
+      "fromWorkId": "W-6",
+      "toWorkId": "W-8",
+      "type": "finish-to-start"
+    },
+    {
+      "fromWorkId": "W-7",
+      "toWorkId": "W-8",
+      "type": "finish-to-start"
+    },
+    {
+      "fromWorkId": "W-8",
+      "toWorkId": "W-9",
+      "type": "finish-to-start"
+    }
+  ],
+  "comments": [
+    {
+      "workId": "W-3",
+      "authorId": "pumpkin",
+      "createdAt": "2026-12-07T09:00:00Z",
+      "text": "Жаба подмигнула два раза. Команда назвала это двойной капитализацией."
+    }
+  ],
+  "history": [
+    {
+      "workId": "W-3",
+      "actorId": "pumpkin",
+      "changedAt": "2026-12-07T09:30:00Z",
+      "field": "statusId",
+      "oldValue": "todo",
+      "newValue": "in-progress"
+    }
+  ],
+  "hypothesis": {
+    "control": "Обычный экран накоплений",
+    "treatment": "Тот же экран с анимированной жабой",
+    "primaryMetric": "Доля участников с пополнением счёта за 7 дней после первого просмотра"
+  },
+  "ideas": [
+    {
+      "id": "IDEA-1",
+      "name": "Клиенты чаще пополняют счёт с обаятельной жабой",
+      "roadmapId": "city-q4",
+      "status": "accepted",
+      "problem": "Пользователи редко пополняют счёт после посещения экрана",
+      "hypothesis": "Доля участников с пополнением счёта за 7 дней после первого просмотра"
+    },
+    {
+      "id": "IDEA-2",
+      "roadmapId": "city-q4",
+      "name": "Жаба звонит клиенту в полночь",
+      "problem": "Клиенты пропускают напоминания",
+      "hypothesis": "Ночной звонок привлечёт внимание",
+      "status": "rejected",
+      "decisionReason": "В исследовании участники сочли звонок навязчивым"
+    }
+  ],
+  "stages": [
+    {
+      "id": "BA",
+      "name": "Бизнес-анализ",
+      "initiativeId": "TOAD-1"
+    },
+    {
+      "id": "PA",
+      "name": "Продуктовое исследование",
+      "initiativeId": "TOAD-1"
+    },
+    {
+      "id": "UX",
+      "name": "Дизайн",
+      "initiativeId": "TOAD-1"
+    },
+    {
+      "id": "SA",
+      "name": "Системный анализ",
+      "initiativeId": "TOAD-1"
+    },
+    {
+      "id": "DEV",
+      "name": "Мобильная разработка",
+      "initiativeId": "TOAD-1"
+    },
+    {
+      "id": "AB-PREP",
+      "name": "Подготовка A/B-теста",
+      "initiativeId": "TOAD-1"
+    },
+    {
+      "id": "AB-LAUNCH",
+      "name": "Запуск A/B-теста",
+      "initiativeId": "TOAD-1"
+    },
+    {
+      "id": "AB-RESULT",
+      "name": "Итоги A/B-теста",
+      "initiativeId": "TOAD-1"
+    },
+    {
+      "id": "MEASURE",
+      "name": "События и отчёт",
+      "initiativeId": "TOAD-4"
+    },
+    {
+      "id": "TECH",
+      "name": "Рефакторинг",
+      "initiativeId": "TOAD-5"
+    },
+    {
+      "id": "RESEARCH",
+      "name": "Изучение поведения",
+      "initiativeId": "TOAD-2"
+    },
+    {
+      "id": "WINTER",
+      "name": "Дизайн маскота",
+      "initiativeId": "TOAD-3"
+    }
+  ],
+  "milestones": [
+    {
+      "name": "Запуск A/B-теста",
+      "workId": "W-8",
+      "date": "2026-12-16",
+      "status": "planned"
+    },
+    {
+      "name": "Решение по эксперименту",
+      "workId": "W-9",
+      "date": "2026-12-30",
+      "status": "planned"
+    }
+  ],
+  "stageTemplates": [
+    {
+      "id": "mobile-development",
+      "roadmapId": "city-q4",
+      "name": "Мобильная разработка",
+      "items": [
+        {
+          "name": "Системный анализ",
+          "durationWorkingDays": 5
+        },
+        {
+          "name": "Дизайн",
+          "durationWorkingDays": 5
+        },
+        {
+          "name": "Разработка",
+          "durationWorkingDays": 5
+        }
+      ]
+    }
+  ],
+  "startConstraints": [
+    {
+      "taskId": "W-7",
+      "notBefore": "2026-12-10",
+      "reason": "Согласовать события аналитики"
+    },
+    {
+      "taskId": "W-7",
+      "notBefore": "2026-12-11",
+      "reason": "Дождаться проверки выборки"
+    }
+  ]
+}
