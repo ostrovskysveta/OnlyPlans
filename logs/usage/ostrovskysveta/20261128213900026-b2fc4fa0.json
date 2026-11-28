@@ -1,0 +1,56 @@
+[
+  {
+    "ts": "2026-11-28T21:39:00.159Z",
+    "session_id": "20261128213900026-b2fc4fa0",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Проверка и подготовка слияния",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-11-28T21:39:00.276Z",
+    "session_id": "20261128213900026-b2fc4fa0",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Проверка и подготовка слияния",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-11-28T21:39:00.405Z",
+    "session_id": "20261128213900026-b2fc4fa0",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "functions.exec",
+    "purpose": "Проверка и подготовка слияния",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-11-28T21:39:00.530Z",
+    "session_id": "20261128213900026-b2fc4fa0",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "exec_command",
+    "purpose": "Проверка и подготовка слияния",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-11-28T21:39:00.658Z",
+    "session_id": "20261128213900026-b2fc4fa0",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "git",
+    "purpose": "Проверка и подготовка слияния",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-11-28T21:39:00.780Z",
+    "session_id": "20261128213900026-b2fc4fa0",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "node",
+    "purpose": "Проверка и подготовка слияния",
+    "version": "unknown"
+  }
+]

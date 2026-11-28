@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "id": "20261128213900026-b2fc4fa0",
+  "participant": "ostrovskysveta",
+  "task": "Публикация демо Гипножаба",
+  "environment": "Codex",
+  "started_at": "2026-11-28T21:39:00.027Z",
+  "ended_at": "2026-11-28T21:39:53.410Z",
+  "status": "closed",
+  "duration_sec": 53,
+  "tokens": {
+    "source": "estimated",
+    "total": 264,
+    "range_low": 222,
+    "range_high": 459,
+    "scope": "journal_only",
+    "method": "characters-v1",
+    "evidence": "Только сохранившиеся тексты задачи, результата, решений и инструментов. Исходная переписка недоступна; расход всей сессии по этим данным оценить нельзя. Архивные копии original_sources не учитываются."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "Демо и сценарии проверены, подготовлены к публикации через PR."
+}
