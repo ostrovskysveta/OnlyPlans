@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "id": "20261128223754638-c6434323",
+  "participant": "krokharina",
+  "task": "Переработка структуры и оформления БА 3.1",
+  "environment": "ChatGPT GPT-6.2",
+  "started_at": "2026-11-28T22:37:54.642Z",
+  "ended_at": "2026-11-28T22:41:57.733Z",
+  "status": "closed",
+  "duration_sec": 243,
+  "tokens": {
+    "source": "estimated",
+    "total": 194,
+    "range_low": 162,
+    "range_high": 336,
+    "scope": "journal_only",
+    "method": "characters-v1",
+    "evidence": "Только сохранившиеся тексты задачи, результата, решений и инструментов. Исходная переписка недоступна; расход всей сессии по этим данным оценить нельзя. Архивные копии original_sources не учитываются."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "Обновлена структура БА 3.1, добавлены таблицы и пять диаграмм, удалены устаревшие БА 3.0 и docs/ba"
+}
