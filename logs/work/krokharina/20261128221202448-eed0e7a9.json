@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "id": "20261128221202448-eed0e7a9",
+  "participant": "krokharina",
+  "task": "Актуализация Business Analysis v3.1 и требований безопасности",
+  "environment": "ChatGPT GPT-6.2",
+  "started_at": "2026-11-28T22:12:02.453Z",
+  "ended_at": "2026-11-28T22:15:56.932Z",
+  "status": "closed",
+  "duration_sec": 234,
+  "tokens": {
+    "source": "estimated",
+    "total": 66,
+    "range_low": 54,
+    "range_high": 112,
+    "scope": "observed_text",
+    "method": "characters-v1",
+    "evidence": "Доступные тексты запросов, ответов и инструментов; кириллица / 1.7, остальные символы / 4. Скрытый и повторно переданный контекст может быть не учтён. Это не billing usage."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "Подготовлены БА v3.1 и проект требований безопасности; зарегистрированы решения; публикация ветки после локальной проверки. Токены: наблюдение частичное, не весь диалог.",
+  "token_samples": [
+    {
+      "id": "current-confirmation",
+      "channel": "input",
+      "chars": 2,
+      "cyrillic_chars": 2,
+      "other_chars": 0,
+      "total": 2,
+      "range_low": 1,
+      "range_high": 2
+    },
+    {
+      "id": "handoff-output",
+      "channel": "output",
+      "chars": 125,
+      "cyrillic_chars": 95,
+      "other_chars": 30,
+      "total": 64,
+      "range_low": 53,
+      "range_high": 110
+    }
+  ]
+}
