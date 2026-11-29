@@ -1,0 +1,20 @@
+[
+  {
+    "ts": "2026-11-28T22:15:51.088Z",
+    "session_id": "20261128221202448-eed0e7a9",
+    "participant": "krokharina",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Ведение журналов по AGENTS.md",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-11-28T22:15:51.677Z",
+    "session_id": "20261128221202448-eed0e7a9",
+    "participant": "krokharina",
+    "kind": "plugin",
+    "name": "GitHub",
+    "purpose": "Чтение исходной БА и правил репозитория через подключение GitHub",
+    "version": "unknown"
+  }
+]
