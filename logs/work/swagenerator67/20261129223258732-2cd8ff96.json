@@ -1,0 +1,75 @@
+{
+  "schema_version": 2,
+  "id": "20261129223258732-2cd8ff96",
+  "participant": "swagenerator67",
+  "task": "Актуализировать исследование семи продуктов по БА 3.1 и обновить PR сравнения",
+  "environment": "Codex / GPT-6",
+  "started_at": "2026-11-29T22:32:58.734Z",
+  "ended_at": "2026-11-29T22:35:27.089Z",
+  "status": "closed",
+  "duration_sec": 148,
+  "tokens": {
+    "source": "estimated",
+    "total": 374,
+    "range_low": 311,
+    "range_high": 655,
+    "scope": "observed_text",
+    "method": "characters-v1",
+    "evidence": "Доступные тексты запросов, ответов и инструментов; кириллица / 1.7, остальные символы / 4. Скрытый и повторно переданный контекст может быть не учтён. Это не billing usage."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "Обновлено сравнение шести внешних аналогов и внутреннего продукта по БА v3.1; добавлены критерии и сценарии проверки. Публичные и пользовательские материалы подготовлены раздельно.",
+  "token_samples": [
+    {
+      "id": "main-request",
+      "channel": "input",
+      "chars": 217,
+      "cyrillic_chars": 170,
+      "other_chars": 47,
+      "total": 112,
+      "range_low": 94,
+      "range_high": 194
+    },
+    {
+      "id": "resume",
+      "channel": "input",
+      "chars": 18,
+      "cyrillic_chars": 15,
+      "other_chars": 3,
+      "total": 10,
+      "range_low": 8,
+      "range_high": 17
+    },
+    {
+      "id": "update",
+      "channel": "output",
+      "chars": 238,
+      "cyrillic_chars": 176,
+      "other_chars": 62,
+      "total": 120,
+      "range_low": 100,
+      "range_high": 207
+    },
+    {
+      "id": "diff-stats",
+      "channel": "tool",
+      "chars": 131,
+      "cyrillic_chars": 0,
+      "other_chars": 131,
+      "total": 33,
+      "range_low": 26,
+      "range_high": 66
+    },
+    {
+      "id": "result-summary",
+      "channel": "output",
+      "chars": 192,
+      "cyrillic_chars": 150,
+      "other_chars": 42,
+      "total": 99,
+      "range_low": 83,
+      "range_high": 171
+    }
+  ]
+}
