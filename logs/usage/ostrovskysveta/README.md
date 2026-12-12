@@ -421,3 +421,12 @@ Integrate analytics kit and required GitHub check
 - **mode: Default** — Публикация (2026-12-12T13:56:30.433Z; версия: unknown)
 - **skill: project-journal** — Журнал (2026-12-12T13:56:30.597Z; версия: unknown)
 - **tool: PowerShell, Git, Node.js** — Проверка состава и публикация (2026-12-12T13:56:30.760Z; версия: unknown)
+## 2026-12-12T13:58:52.291Z — 20261212135852290-25e17641
+
+Слияние ветки этапов и авторизации в main
+
+[Работа](../../work/ostrovskysveta/20261212135852290-25e17641.json) · [Решения](../../decisions/ostrovskysveta/20261212135852290-25e17641.json) · [Инструменты](../../usage/ostrovskysveta/20261212135852290-25e17641.json)
+
+- **mode: Default** — Слияние (2026-12-12T13:58:52.474Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T13:58:52.632Z; версия: unknown)
+- **tool: PowerShell, Git, Node.js** — Проверка и обновление main (2026-12-12T13:58:52.803Z; версия: unknown)
