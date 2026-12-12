@@ -1,0 +1,47 @@
+[
+  {
+    "ts": "2026-12-12T11:38:33.451Z",
+    "session_id": "20261212113820780-ea8fc4c8",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Реализация",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:38:33.580Z",
+    "session_id": "20261212113820780-ea8fc4c8",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:38:33.710Z",
+    "session_id": "20261212113820780-ea8fc4c8",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Node.js, Git, view_image",
+    "purpose": "Анализ макетов и проекта",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:39:12.480Z",
+    "session_id": "20261212113820780-ea8fc4c8",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "tar, Invoke-WebRequest, apply_patch",
+    "purpose": "Распаковка зависимостей для шрифта и тестов, реализация интерфейса",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:41:12.846Z",
+    "session_id": "20261212113820780-ea8fc4c8",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "Chrome, Playwright Core",
+    "purpose": "Сравнение с PNG и проверка пользовательских действий",
+    "version": "unknown"
+  }
+]

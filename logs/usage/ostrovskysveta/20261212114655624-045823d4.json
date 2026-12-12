@@ -1,0 +1,29 @@
+[
+  {
+    "ts": "2026-12-12T11:47:17.090Z",
+    "session_id": "20261212114655624-045823d4",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Публикация",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:47:17.220Z",
+    "session_id": "20261212114655624-045823d4",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Проверка журналов",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:47:17.345Z",
+    "session_id": "20261212114655624-045823d4",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Node.js, Git, Playwright Core, Chrome",
+    "purpose": "Проверка и отправка ветки",
+    "version": "unknown"
+  }
+]

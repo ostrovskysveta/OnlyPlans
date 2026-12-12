@@ -154,3 +154,23 @@ Integrate analytics kit and required GitHub check
 - **tool: exec_command** — Проверка и подготовка слияния (2026-11-28T21:39:00.530Z; версия: unknown)
 - **tool: git** — Проверка и подготовка слияния (2026-11-28T21:39:00.658Z; версия: unknown)
 - **tool: node** — Проверка и подготовка слияния (2026-11-28T21:39:00.780Z; версия: unknown)
+## 2026-12-12T11:38:20.782Z — 20261212113820780-ea8fc4c8
+
+Реализовать переименование роадмапа по макетам
+
+[Работа](../../work/ostrovskysveta/20261212113820780-ea8fc4c8.json) · [Решения](../../decisions/ostrovskysveta/20261212113820780-ea8fc4c8.json) · [Инструменты](../../usage/ostrovskysveta/20261212113820780-ea8fc4c8.json)
+
+- **mode: Default** — Реализация (2026-12-12T11:38:33.451Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T11:38:33.580Z; версия: unknown)
+- **tool: PowerShell, Node.js, Git, view_image** — Анализ макетов и проекта (2026-12-12T11:38:33.710Z; версия: unknown)
+- **tool: tar, Invoke-WebRequest, apply_patch** — Распаковка зависимостей для шрифта и тестов, реализация интерфейса (2026-12-12T11:39:12.480Z; версия: unknown)
+- **tool: Chrome, Playwright Core** — Сравнение с PNG и проверка пользовательских действий (2026-12-12T11:41:12.846Z; версия: unknown)
+## 2026-12-12T11:46:55.625Z — 20261212114655624-045823d4
+
+Отправить прототип переименования в GitHub
+
+[Работа](../../work/ostrovskysveta/20261212114655624-045823d4.json) · [Решения](../../decisions/ostrovskysveta/20261212114655624-045823d4.json) · [Инструменты](../../usage/ostrovskysveta/20261212114655624-045823d4.json)
+
+- **mode: Default** — Публикация (2026-12-12T11:47:17.090Z; версия: unknown)
+- **skill: project-journal** — Проверка журналов (2026-12-12T11:47:17.220Z; версия: unknown)
+- **tool: PowerShell, Node.js, Git, Playwright Core, Chrome** — Проверка и отправка ветки (2026-12-12T11:47:17.345Z; версия: unknown)

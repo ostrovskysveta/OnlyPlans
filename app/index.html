@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OnlyPlans · Roadmap</title>
+  <link rel="stylesheet" href="roadmap.css">
+  <script defer src="roadmap.js"></script>
+</head>
+<body>
+  <header>
+    <strong><svg viewBox="0 0 25 25" aria-hidden="true"><rect width="25" height="25" rx="6" fill="currentColor"/><path d="M6 7.5h14m-14 6h10m-10 6h5" stroke="white" stroke-width="3"/></svg>OnlyPlans</strong>
+    <div class="tabs">
+      <span class="active">Roadmap</span>
+      <span><svg viewBox="0 0 16 16"><path d="M2 14V7h3v7m1 0V3h3v11m2 0V9h2v5"/></svg>Resources</span>
+      <span><svg viewBox="0 0 16 16"><path d="M2 3h2v11H2zM6 3h2v11H6zM9 4l2-1 4 10-2 1z"/></svg>Library</span>
+    </div>
+    <span class="workspace">Shared workspace</span>
+    <span class="profile">My profile<svg viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg></span>
+  </header>
+  <main>
+    <section class="heading">
+      <h1><button id="rename" title="Rename roadmap">
+        <span id="name" dir="auto">Роадмап команды Актимель</span>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2 14 1-4 8-9 3 3-8 9zM8 4l4 4"/></svg>
+      </button></h1>
+      <form hidden>
+        <input aria-label="Roadmap name" aria-describedby="hint" autocomplete="off" dir="auto">
+        <button id="save">Save</button>
+        <button type="button" id="cancel">Cancel</button>
+        <small id="hint"></small>
+      </form>
+      <small role="status"></small>
+    </section>
+    <div class="toolbar">
+      <span class="dates">Nov 02 – Jan 25<svg viewBox="0 0 16 16"><path d="M3 3h10v11H3zM2 7h12M5 1v4m6-4v4"/></svg></span>
+      <div class="segments"><span>Initiatives</span><span>People</span></div>
+    </div>
+    <section class="timeline" aria-label="Roadmap timeline">
+      <div class="labels">INITIATIVES <span>+</span></div>
+      <div class="scroll" tabindex="0" aria-label="Weeks">
+        <div class="calendar">
+          <div class="months"><span>November</span><span>December</span><span>January</span></div>
+          <div class="weeks">
+            <span>02–08 Nov</span><span>09–15 Nov</span><span>16–22 Nov</span><span>23–29 Nov</span>
+            <span>30 Nov–06 Dec</span><span>07–13 Dec</span><span>14–20 Dec</span><span>21–27 Dec</span>
+            <span>28 Dec–03 Jan</span><span>04–10 Jan</span><span>11–17 Jan</span><span>18–24 Jan</span>
+          </div>
+          <div class="today">18 Nov</div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
