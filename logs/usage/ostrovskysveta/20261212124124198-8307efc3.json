@@ -1,0 +1,38 @@
+[
+  {
+    "ts": "2026-12-12T12:41:47.496Z",
+    "session_id": "20261212124124198-8307efc3",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал OnlyPlans",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:41:47.638Z",
+    "session_id": "20261212124124198-8307efc3",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Codex",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:41:47.782Z",
+    "session_id": "20261212124124198-8307efc3",
+    "participant": "ostrovskysveta",
+    "kind": "model",
+    "name": "GPT-6",
+    "purpose": "Выполнение запроса",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:41:47.947Z",
+    "session_id": "20261212124124198-8307efc3",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, functions.exec, Node.js",
+    "purpose": "Копирование, проверка SHA-256 и журнал",
+    "version": "unknown"
+  }
+]

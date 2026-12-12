@@ -1,0 +1,75 @@
+{
+  "schema_version": 2,
+  "id": "20261212124555290-f4ed78c0",
+  "participant": "ostrovskysveta",
+  "task": "Уточнить минимальные права Яндекс ID для OnlyPlans",
+  "environment": "Codex / GPT-6",
+  "started_at": "2026-12-12T12:45:55.292Z",
+  "ended_at": "2026-12-12T12:46:19.469Z",
+  "status": "closed",
+  "duration_sec": 24,
+  "tokens": {
+    "source": "estimated",
+    "total": 427,
+    "range_low": 352,
+    "range_high": 763,
+    "scope": "observed_text",
+    "method": "characters-v1",
+    "evidence": "Доступные тексты запросов, ответов и инструментов; кириллица / 1.7, остальные символы / 4. Скрытый и повторно переданный контекст может быть не учтён. Это не billing usage."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "Уточнено разрешение по скриншоту. Настройки не изменялись.",
+  "token_samples": [
+    {
+      "id": "a",
+      "channel": "output",
+      "chars": 113,
+      "cyrillic_chars": 70,
+      "other_chars": 43,
+      "total": 52,
+      "range_low": 43,
+      "range_high": 92
+    },
+    {
+      "id": "t",
+      "channel": "tool",
+      "chars": 154,
+      "cyrillic_chars": 0,
+      "other_chars": 154,
+      "total": 39,
+      "range_low": 30,
+      "range_high": 77
+    },
+    {
+      "id": "w",
+      "channel": "tool",
+      "chars": 69,
+      "cyrillic_chars": 0,
+      "other_chars": 69,
+      "total": 18,
+      "range_low": 13,
+      "range_high": 35
+    },
+    {
+      "id": "w2",
+      "channel": "tool",
+      "chars": 511,
+      "cyrillic_chars": 314,
+      "other_chars": 197,
+      "total": 234,
+      "range_low": 196,
+      "range_high": 413
+    },
+    {
+      "id": "r",
+      "channel": "output",
+      "chars": 170,
+      "cyrillic_chars": 121,
+      "other_chars": 49,
+      "total": 84,
+      "range_low": 70,
+      "range_high": 146
+    }
+  ]
+}

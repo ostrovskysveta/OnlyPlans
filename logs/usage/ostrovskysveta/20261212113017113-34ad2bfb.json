@@ -1,0 +1,29 @@
+[
+  {
+    "ts": "2026-12-12T11:30:24.794Z",
+    "session_id": "20261212113017113-34ad2bfb",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Консультация",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:30:24.926Z",
+    "session_id": "20261212113017113-34ad2bfb",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Ведение журнала",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:30:25.056Z",
+    "session_id": "20261212113017113-34ad2bfb",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Node.js",
+    "purpose": "Структура папок и журнал",
+    "version": "unknown"
+  }
+]

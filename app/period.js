@@ -12,8 +12,14 @@
   const short = n => format(n, { month: 'short', day: '2-digit' });
   const full = n => format(n, { month: 'short', day: '2-digit', year: 'numeric' });
   const monthName = m => format(firstDay(m), { month: 'long', year: 'numeric' });
-  const today = day('2026-11-26');
-  const initial = demo ? [day('2026-12-01'), day('2026-12-31')] : [day('2026-11-02'), day('2027-01-25')];
+  const now = new Date();
+  const today = account ? Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / dayMs : day('2026-11-26');
+  const initial = account ? [today, today + 27] : demo ? [day('2026-12-01'), day('2026-12-31')] : [day('2026-11-02'), day('2027-01-25')];
+  if (account) {
+    account.defaultPeriod = initial;
+    account.preferences ??= {view:'initiatives', period:initial};
+    find('.period-top span').textContent = 'Today · ' + full(today);
+  }
   const storageKey = 'roadmap.period';
   let applied = initial;
   try {
@@ -115,6 +121,10 @@
   });
   find('#apply').onclick = () => {
     if (end == null) return;
+    if (account && end - start > 3660) {
+      find('#note').textContent = 'Выберите период не более 3661 дня.';
+      return;
+    }
     applied = [start, end];
     saveSetting(storageKey, JSON.stringify(applied), 'period');
     drawTimeline();
@@ -160,38 +170,138 @@
       ['Sveta', 7, 21], ['Anna', 21, 35], ['Dasha', 35, 49], ['Alex', 49, 70], ['Katya', 70, 80]
     ]]
   ];
-  const directory = demo ? hypnotoad.people : Object.fromEntries(
+  const directory = Object.assign(Object.create(null), account ? {} : demo ? hypnotoad.people : Object.fromEntries(
     Object.entries(roles).map(([name, [role]]) => [name, {name, role}])
-  );
-  const initiatives = demo ? hypnotoad.initiatives : sample.map(([name, color, stages]) => ({
+  ));
+  const initiatives = account ? [] : demo ? structuredClone(hypnotoad.initiatives) : sample.map(([name, color, stages]) => ({
     name, color,
     tasks: stages.map(([owner, from, until]) => ({
       owners: [owner], from: initial[0] + from, to: initial[0] + until - 1,
       stage: owner === 'Nikita' ? 'Testing' : roles[owner][0], color: roles[owner][1]
     }))
   }));
-  const tasks = initiatives.flatMap(project => project.tasks.map(task => ({
-    ...task, project,
-    from: task.from ?? day(task.start), to: task.to ?? day(task.end)
-  })));
-
-  // Inclusive dates: an item ending today still occupies its lane today.
-  function assignLanes(items) {
-    const ends = [];
-    items.sort((x, y) => x.from - y.from);
-    for (const task of items) {
-      const free = ends.findIndex(end => end < task.left);
-      task.lane = free < 0 ? ends.length : free;
-      ends[task.lane] = task.right;
+  const canCreate = !account || account.role !== 'reader';
+  const extra = [];
+  if (!account) {
+    try {
+      const saved = JSON.parse(readSetting('initiatives'));
+      if (Array.isArray(saved)) {
+        for (const item of saved) {
+          if (typeof item?.name !== 'string' || !item.name.trim() || typeof item.description !== 'string') continue;
+          extra.push({name:item.name, description:item.description});
+          initiatives.push({...item, tasks:[]});
+        }
+      }
+    } catch {
+      storageError.textContent = 'Не удалось прочитать локальные инициативы.';
     }
-    return Math.max(1, ends.length);
   }
+  const palette = ['research','development','testing','launch','design','technical'];
+  const normalize = task => ({...task, from: task.from ?? day(task.start), to: task.to ?? day(task.end)});
+  let local = {};
+  if (!account) {
+    try { local = JSON.parse(readSetting('schedule')) || {}; } catch { local = {}; }
+    initiatives.forEach((project, i) => {
+      project.tasks = (local.rows?.[i] ?? project.tasks).map(normalize);
+      project.color ??= palette[i % palette.length];
+    });
+    for (const [id, person] of Object.entries(local.directory || {})) directory[id] = person;
+  }
+  let tasks = [];
+  function refresh() {
+    if (account) {
+      for (const id of Object.keys(directory)) delete directory[id];
+      for (const name of account.plan.directory ?? []) directory[name]={name,role:''};
+      initiatives.length = 0;
+      for (const project of account.plan.initiatives) {
+        const color = palette[initiatives.length % palette.length];
+        for (const task of project.tasks) {
+          for (const person of task.owners) directory[person] = {name:person,role:''};
+        }
+        initiatives.push({...project,color,tasks:project.tasks.map(t=>normalize({color,...t}))});
+      }
+    }
+    tasks = initiatives.flatMap(project => project.tasks.map((task,slot) => ({...task,slot,project})));
+    drawTimeline();
+  }
+  if (account) account.render = refresh;
+
+  function commit(projects, magnetic) {
+    const x = calendar.parentElement.scrollLeft, y = timeline.scrollTop;
+    if (account) {
+      account.plan.initiatives = projects.map(({name,description,tasks})=>({
+        name,description,tasks:tasks.map(({stage,from,to,owners,type,category,color})=>({
+          stage,owners,type,category,color,
+          start:date(from).toISOString().slice(0,10), end:date(to).toISOString().slice(0,10)
+        }))
+      }));
+      account.plan.directory = Object.keys(directory);
+      account.plan.magnetic = magnetic;
+      account.changed('plan');
+    } else {
+      projects.forEach((project,i)=>{ initiatives[i].tasks = project.tasks; });
+      saveSetting('schedule',JSON.stringify({magnetic,rows:projects.map(p=>p.tasks),directory}),'stages');
+    }
+    refresh();
+    calendar.parentElement.scrollLeft = x;
+    timeline.scrollTop = y;
+  }
+
+  const dialog = document.querySelector('#initiative-dialog');
+  const form = dialog.querySelector('form');
+  const {initiativeName, summary} = form.elements;
+  const submit = form.querySelector('[type=submit]');
+  const warning = form.querySelector('[role=alert]');
+  const info = document.querySelector('#initiative-info');
+  info.querySelector('button').onclick = () => info.close();
+
+  function openInitiative() {
+    if (!canCreate) return;
+    form.reset();
+    warning.textContent = '';
+    submit.disabled = true;
+    dialog.showModal();
+  }
+  initiativeName.oninput = () => { submit.disabled = !initiativeName.value.trim(); };
+  form.querySelector('[type=button]').onclick = () => dialog.close();
+  form.onsubmit = event => {
+    event.preventDefault();
+    const name = initiativeName.value.trim();
+    if (!dialog.open || !canCreate || !name) return;
+    if (initiatives.length >= 200) {
+      warning.textContent = 'В плане уже 200 инициатив.';
+      return;
+    }
+    const project = {name, description:summary.value.trim()};
+    dialog.close();
+    if (account) {
+      account.plan.initiatives.push({...project, tasks:[]});
+      document.querySelector('#add-stage').disabled = false;
+      account.render();
+      account.changed('plan');
+    } else {
+      extra.push(project);
+      initiatives.push({...project, color:palette[initiatives.length % palette.length],tasks:[]});
+      saveSetting('initiatives', JSON.stringify(extra), 'initiatives');
+      drawTimeline();
+    }
+    const row = labels.lastElementChild;
+    row.classList.add('just-added');
+    row.querySelector('.initiative-name').focus({preventScroll:true});
+    row.scrollIntoView({block:'nearest'});
+  };
 
   // Count simultaneous initiatives, joining adjacent intervals with the same peak.
   function peakFor(items) {
     const changes = new Map();
-    for (const {left, right} of items) {
-      changes.set(left, (changes.get(left) || 0) + 1);
+    // Merge overlapping contributions within each initiative before counting.
+    const ends = new Map();
+    for (const {project,left,right} of [...items].sort((a,b)=>a.left-b.left)) {
+      const previous = ends.get(project);
+      if (previous >= right) continue;
+      ends.set(project,right);
+      const start = previous >= left ? previous+1 : left;
+      changes.set(start, (changes.get(start) || 0) + 1);
       changes.set(right + 1, (changes.get(right + 1) || 0) - 1);
     }
     let peak = {count: 0};
@@ -210,11 +320,18 @@
     const visible = tasks.filter(task => task.from <= b && task.to >= a)
       .map(task => ({...task, left: Math.max(a, task.from), right: Math.min(b, task.to)}));
     const groups = people ? Object.keys(directory) : initiatives;
-    timeline.classList.toggle('variable-rows', demo || people);
+    timeline.classList.toggle('variable-rows', !!account || demo || people);
     const heading = element(labels, 'div', 'row-title', people ? 'PEOPLE' : 'INITIATIVES');
     if (!people) {
       element(heading, 'span', 'total', initiatives.length);
-      element(labels, 'span', 'plus', '+');
+      if (canCreate) {
+        const add = element(labels, 'button', 'plus', '+');
+        add.id = 'add-project';
+        add.title = 'Добавить инициативу';
+        add.setAttribute('aria-label', add.title);
+        add.setAttribute('aria-haspopup', 'dialog');
+        add.onclick = openInitiative;
+      }
     }
     let top = 63;
     function place(el, range, gap) {
@@ -225,9 +342,10 @@
       const items = visible.filter(task => people ? task.owners.includes(group) : task.project === group);
       if (people && !items.length) continue;
       const peak = people && peakFor(items);
+      const layout = !people && Schedule.lanes(items,a,b);
       const height = people
         ? Math.max(peak.count > 1 ? 140 : 72, items.length * 40 + (items.length >= 6 ? 32 : 12))
-        : 96 + 68 * (assignLanes(items) - 1);
+        : layout.height;
       const row = element(labels, 'div', people ? 'person' : 'initiative', '');
       row.style.height = height + 'px';
       const line = element(calendar, 'div', 'row-divider', '');
@@ -247,32 +365,54 @@
         }
       } else {
         element(row, 'span', 'number', String(index + 1).padStart(2, '0'));
-        element(row, 'div', '', group.name);
+        const name = element(row, 'button', 'initiative-name', group.name);
+        name.title = group.name;
+        name.setAttribute('aria-haspopup', 'dialog');
+        name.onclick = () => {
+          info.querySelector('h2').textContent = group.name;
+          info.querySelector('p').textContent = group.description || 'Описание не добавлено.';
+          info.showModal();
+        };
       }
       items.forEach((task, lane) => {
-        const owners = task.owners.map(id => directory[id].name).join(', ') || 'Unassigned';
+        const owners = task.owners.map(id => directory[id]?.name || id).join(', ') || 'Unassigned';
         const label = task.id ? task.id + ' ' + task.stage : task.stage;
         const bar = people
           ? element(calendar, 'div', 'contribution ' + task.project.color, task.id ? task.id + ' · ' + task.project.name : task.project.name)
           : element(calendar, 'div', 'stage ' + task.color, label);
         if (!people) element(bar, 'div', '', owners);
+        tools.bind(bar, initiatives.indexOf(task.project), task.slot, task.to <= b);
         if (task.id) bar.dataset.work = task.id;
         bar.title = [task.project.name, label, owners, full(task.from) + ' – ' + full(task.to)].join(' · ');
         bar.setAttribute('aria-label', bar.title);
-        bar.style.top = top + (people ? 13 + 40 * lane : 19 + 68 * task.lane) + 'px';
+        bar.style.top = top + (people ? 13 + 40 * lane : 19 + 68 * layout.positions.get(task)) + 'px';
         place(bar, task, 4);
       });
-      if (original && !people) {
-        const add = element(calendar, 'div', 'add-stage', '+ Add');
-        add.style.top = top + 31 + 'px';
-        add.style.left = 'calc(' + scale(items.at(-1).right + 1) + ' + 8px)';
+      if (canCreate && !people) {
+        const plus = element(row,'button','row-add','+');
+        plus.title = 'Add stage to ' + group.name;
+        plus.setAttribute('aria-label',plus.title);
+        plus.onclick = () => tools.library(index);
+        if (!group.tasks.length || (original && items.length && Math.max(...items.map(t=>t.right)) <= b-5)) {
+          const add = element(calendar,'button','add-stage', account ? '+ Этап' : '+ Add');
+          add.style.top = top + 31 + 'px';
+          add.style.left = !items.length ? '12px' : 'calc(' + scale(Math.max(...items.map(t=>t.right))+1) + ' + 8px)';
+          add.onclick = () => tools.library(index);
+        }
       }
       top += height;
     }
-    if (demo && top > 63) {
+    if ((account || demo) && top > 63) {
       element(calendar, 'div', 'row-divider', '').style.top = top + 'px';
     }
-    if (!visible.some(task => !people || task.owners.length)) element(calendar, 'div', 'empty', 'No tasks in this period');
+    if (!visible.some(task => !people || task.owners.length)) {
+      if (!people && !initiatives.length && canCreate) {
+        element(calendar, 'button', 'empty first-initiative', '+ Добавить инициативу').onclick = openInitiative;
+      } else if (people || !canCreate || initiatives.some(i=>i.tasks.length)) {
+        const empty = element(calendar, 'div', 'empty', 'No tasks in this period');
+        if (account && !people && canCreate) empty.style.left = '125px';
+      }
+    }
     timeline.style.setProperty('--content-height', Math.max(top + 1, 641) + 'px');
   }
 
@@ -301,7 +441,7 @@
     const [a, b] = applied;
     const length = b - a + 1;
     const daily = length <= 31;
-    const original = !demo && a === initial[0] && b === initial[1];
+    const original = !account && !demo && a === initial[0] && b === initial[1];
     const marker = original ? day('2026-11-18') : today;
     const scale = n => (n - a) * 100 / length + '%';
     trigger.querySelector('span').textContent = short(a) + ' – ' + short(b);
@@ -335,10 +475,16 @@
       tick.style.width = scale(a + Math.min(step, b - n + 1));
     }
     drawRows(a, b, scale, original);
+    tools.sync(people);
     if (marker >= a && marker <= b) {
       const pin = element(calendar, 'div', 'pin', short(marker).split(' ').reverse().join(' '));
       pin.style.left = scale(marker + (daily ? 0.5 : 0));
     }
   }
-  drawTimeline();
+  const tools = installStageTools({
+    initiatives, directory, calendar, labels, canCreate, openInitiative, commit,
+    range:()=>applied, savedMagnet:account ? account.plan.magnetic : local.magnetic
+  });
+  if (account) account.stageTools = tools;
+  refresh();
 })();

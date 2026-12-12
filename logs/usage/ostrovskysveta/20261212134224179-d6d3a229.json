@@ -1,0 +1,38 @@
+[
+  {
+    "ts": "2026-12-12T13:42:24.343Z",
+    "session_id": "20261212134224179-d6d3a229",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Тестирование",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T13:42:24.492Z",
+    "session_id": "20261212134224179-d6d3a229",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T13:42:24.640Z",
+    "session_id": "20261212134224179-d6d3a229",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Node.js, Chrome, Playwright Core",
+    "purpose": "Проверка БТ и регрессии",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T13:45:04.704Z",
+    "session_id": "20261212134224179-d6d3a229",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "view_image",
+    "purpose": "Проверка мобильной карточки",
+    "version": "unknown"
+  }
+]

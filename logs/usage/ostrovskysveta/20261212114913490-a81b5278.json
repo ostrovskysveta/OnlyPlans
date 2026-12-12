@@ -1,0 +1,47 @@
+[
+  {
+    "ts": "2026-12-12T11:49:29.345Z",
+    "session_id": "20261212114913490-a81b5278",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Публикация в main",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:49:29.467Z",
+    "session_id": "20261212114913490-a81b5278",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:49:29.586Z",
+    "session_id": "20261212114913490-a81b5278",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Git, Node.js, Chrome, Playwright Core",
+    "purpose": "Синхронизация, тест и проверка",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:50:25.005Z",
+    "session_id": "20261212114913490-a81b5278",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "GitHub REST API, Invoke-RestMethod",
+    "purpose": "Открытие и проверка PR",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:50:25.146Z",
+    "session_id": "20261212114913490-a81b5278",
+    "participant": "ostrovskysveta",
+    "kind": "plugin",
+    "name": "codex-app-tools",
+    "purpose": "attach_pull_request для PR №15",
+    "version": "unknown"
+  }
+]

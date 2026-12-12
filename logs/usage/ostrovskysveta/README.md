@@ -154,6 +154,53 @@ Integrate analytics kit and required GitHub check
 - **tool: exec_command** — Проверка и подготовка слияния (2026-11-28T21:39:00.530Z; версия: unknown)
 - **tool: git** — Проверка и подготовка слияния (2026-11-28T21:39:00.658Z; версия: unknown)
 - **tool: node** — Проверка и подготовка слияния (2026-11-28T21:39:00.780Z; версия: unknown)
+## 2026-12-12T11:20:54.058Z — 20261212112054051-60429192
+
+Обновить локальную копию OnlyPlans с GitHub
+
+[Работа](../../work/ostrovskysveta/20261212112054051-60429192.json) · [Решения](../../decisions/ostrovskysveta/20261212112054051-60429192.json) · [Инструменты](../../usage/ostrovskysveta/20261212112054051-60429192.json)
+
+- **mode: Default** — Работа в Codex (2026-12-12T11:21:27.555Z; версия: unknown)
+- **skill: project-journal** — Журнал проекта (2026-12-12T11:21:27.735Z; версия: unknown)
+- **tool: PowerShell, Git, Git Credential Manager, Node.js** — Проверка логина, синхронизация и журнал (2026-12-12T11:21:27.903Z; версия: unknown)
+## 2026-12-12T11:25:52.233Z — 20261212112552231-95d4588b
+
+Проверить наличие ссылок Figma и макетов в OnlyPlans
+
+[Работа](../../work/ostrovskysveta/20261212112552231-95d4588b.json) · [Решения](../../decisions/ostrovskysveta/20261212112552231-95d4588b.json) · [Инструменты](../../usage/ostrovskysveta/20261212112552231-95d4588b.json)
+
+- **mode: Default** — Проверка папки (2026-12-12T11:25:59.695Z; версия: unknown)
+- **skill: project-journal** — Учёт проверки (2026-12-12T11:25:59.825Z; версия: unknown)
+- **tool: PowerShell, Git, Node.js** — Поиск ссылок, инвентаризация файлов и журнал (2026-12-12T11:25:59.965Z; версия: unknown)
+## 2026-12-12T11:28:35.829Z — 20261212112835827-0b93ba57
+
+Оценить бюджет размещения OnlyPlans
+
+[Работа](../../work/ostrovskysveta/20261212112835827-0b93ba57.json) · [Решения](../../decisions/ostrovskysveta/20261212112835827-0b93ba57.json) · [Инструменты](../../usage/ostrovskysveta/20261212112835827-0b93ba57.json)
+
+- **skill: project-journal** — Учёт работы (2026-12-12T11:28:42.131Z; версия: unknown)
+- **mode: Default** — Консультация (2026-12-12T11:29:53.592Z; версия: unknown)
+- **tool: PowerShell** — Git, Git Credential Manager, rg, Node.js и журнал (2026-12-12T11:29:53.722Z; версия: unknown)
+- **tool: web.run** — Проверка тарифов (2026-12-12T11:29:53.856Z; версия: unknown)
+## 2026-12-12T11:28:53.713Z — 20261212112853711-891ed5b8
+
+Выбор простой и надёжной аутентификации для OnlyPlans
+
+[Работа](../../work/ostrovskysveta/20261212112853711-891ed5b8.json) · [Решения](../../decisions/ostrovskysveta/20261212112853711-891ed5b8.json) · [Инструменты](../../usage/ostrovskysveta/20261212112853711-891ed5b8.json)
+
+- **skill: project-journal** — Журнал проекта (2026-12-12T11:29:03.020Z; версия: unknown)
+- **mode: Default** — Анализ требований (2026-12-12T11:29:03.147Z; версия: unknown)
+- **tool: PowerShell, Git, Node.js, functions.exec** — Проверка участника, чтение репозитория и ведение журнала (2026-12-12T11:29:03.293Z; версия: unknown)
+- **tool: web.run** — Сверка документации Яндекса, стоимости подключения и OWASP (2026-12-12T11:29:49.442Z; версия: unknown)
+## 2026-12-12T11:30:17.115Z — 20261212113017113-34ad2bfb
+
+Рекомендации по передаче дизайна из закрытого пространства
+
+[Работа](../../work/ostrovskysveta/20261212113017113-34ad2bfb.json) · [Решения](../../decisions/ostrovskysveta/20261212113017113-34ad2bfb.json) · [Инструменты](../../usage/ostrovskysveta/20261212113017113-34ad2bfb.json)
+
+- **mode: Default** — Консультация (2026-12-12T11:30:24.794Z; версия: unknown)
+- **skill: project-journal** — Ведение журнала (2026-12-12T11:30:24.926Z; версия: unknown)
+- **tool: PowerShell, Node.js** — Структура папок и журнал (2026-12-12T11:30:25.056Z; версия: unknown)
 ## 2026-12-12T11:38:20.782Z — 20261212113820780-ea8fc4c8
 
 Реализовать переименование роадмапа по макетам
@@ -174,6 +221,17 @@ Integrate analytics kit and required GitHub check
 - **mode: Default** — Публикация (2026-12-12T11:47:17.090Z; версия: unknown)
 - **skill: project-journal** — Проверка журналов (2026-12-12T11:47:17.220Z; версия: unknown)
 - **tool: PowerShell, Node.js, Git, Playwright Core, Chrome** — Проверка и отправка ветки (2026-12-12T11:47:17.345Z; версия: unknown)
+## 2026-12-12T11:49:13.491Z — 20261212114913490-a81b5278
+
+Включить прототип переименования в main на GitHub
+
+[Работа](../../work/ostrovskysveta/20261212114913490-a81b5278.json) · [Решения](../../decisions/ostrovskysveta/20261212114913490-a81b5278.json) · [Инструменты](../../usage/ostrovskysveta/20261212114913490-a81b5278.json)
+
+- **mode: Default** — Публикация в main (2026-12-12T11:49:29.345Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T11:49:29.467Z; версия: unknown)
+- **tool: PowerShell, Git, Node.js, Chrome, Playwright Core** — Синхронизация, тест и проверка (2026-12-12T11:49:29.586Z; версия: unknown)
+- **tool: GitHub REST API, Invoke-RestMethod** — Открытие и проверка PR (2026-12-12T11:50:25.005Z; версия: unknown)
+- **plugin: codex-app-tools** — attach_pull_request для PR №15 (2026-12-12T11:50:25.146Z; версия: unknown)
 ## 2026-12-12T11:51:29.856Z — 20261212115129855-a14a4b3e
 
 Выбор периода и обновление шкалы роадмапа
@@ -223,3 +281,143 @@ Integrate analytics kit and required GitHub check
 - **skill: project-journal** — Журнал (2026-12-12T12:11:44.710Z; версия: unknown)
 - **tool: PowerShell, Git, Node.js** — Исходный код, данные и проверки (2026-12-12T12:11:44.860Z; версия: unknown)
 - **tool: Chrome, Playwright Core, view_image, Compress-Archive** — Повторная проверка, просмотр снимков, архив (2026-12-12T12:15:22.496Z; версия: unknown)
+## 2026-12-12T12:16:51.024Z — 20261212121651023-4cfdb78d
+
+Опубликовать календарь, группировки и Гипножабу и объединить с main
+
+[Работа](../../work/ostrovskysveta/20261212121651023-4cfdb78d.json) · [Решения](../../decisions/ostrovskysveta/20261212121651023-4cfdb78d.json) · [Инструменты](../../usage/ostrovskysveta/20261212121651023-4cfdb78d.json)
+
+- **mode: Default** — Публикация (2026-12-12T12:17:13.616Z; версия: unknown)
+- **skill: project-journal** — Проверка журналов (2026-12-12T12:17:13.780Z; версия: unknown)
+- **tool: PowerShell, Git, Node.js, Chrome, Playwright Core, tar** — Проверка данных, тесты, публикация (2026-12-12T12:17:13.937Z; версия: unknown)
+- **tool: GitHub REST API, Invoke-RestMethod** — Открытие PR, проверка Analytics и слияние (2026-12-12T12:18:11.258Z; версия: unknown)
+- **plugin: codex-app-tools** — attach_pull_request для PR №16 (2026-12-12T12:18:11.437Z; версия: unknown)
+## 2026-12-12T12:23:50.680Z — 20261212122350678-63f35d88
+
+Яндекс ID и серверное сохранение роадмапа по БТ
+
+[Работа](../../work/ostrovskysveta/20261212122350678-63f35d88.json) · [Решения](../../decisions/ostrovskysveta/20261212122350678-63f35d88.json) · [Инструменты](../../usage/ostrovskysveta/20261212122350678-63f35d88.json)
+
+- **mode: Default** — Разработка и тесты (2026-12-12T12:24:28.571Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T12:24:28.712Z; версия: unknown)
+- **tool: PowerShell, Git, Node.js, web.run, request_user_input_async** — Анализ БТ, документации Яндекса и проекта (2026-12-12T12:24:28.850Z; версия: unknown)
+- **tool: SQLite, Chrome, Playwright Core, Invoke-WebRequest, Start-Process** — Серверная база, автоматические и локальные проверки, запуск сервера (2026-12-12T12:33:25.886Z; версия: unknown)
+## 2026-12-12T12:37:13.154Z — 20261212123713153-2209dded
+
+Логотип OnlyPlans до 1 МБ
+
+[Работа](../../work/ostrovskysveta/20261212123713153-2209dded.json) · [Решения](../../decisions/ostrovskysveta/20261212123713153-2209dded.json) · [Инструменты](../../usage/ostrovskysveta/20261212123713153-2209dded.json)
+
+- **skill: project-journal** — Журнал проекта (2026-12-12T12:37:19.394Z; версия: unknown)
+- **skill: imagegen** — Генерация логотипа (2026-12-12T12:37:19.545Z; версия: unknown)
+- **mode: Default** — Работа в Codex (2026-12-12T12:38:08.878Z; версия: unknown)
+- **model: GPT-6** — Подготовка логотипа (2026-12-12T12:38:09.026Z; версия: unknown)
+- **tool: PowerShell, Git Credential Manager, Node.js, System.Drawing, functions.exec** — Проверка логина, журнал, экспорт PNG и просмотр миниатюры (2026-12-12T12:38:09.161Z; версия: unknown)
+## 2026-12-12T12:38:35.337Z — 20261212123835336-e99b4c76
+
+Добавить жабку в логотип OnlyPlans до 1 МБ
+
+[Работа](../../work/ostrovskysveta/20261212123835336-e99b4c76.json) · [Решения](../../decisions/ostrovskysveta/20261212123835336-e99b4c76.json) · [Инструменты](../../usage/ostrovskysveta/20261212123835336-e99b4c76.json)
+
+- **skill: project-journal** — Журнал проекта (2026-12-12T12:38:43.238Z; версия: unknown)
+- **skill: imagegen** — Выбор работы с исходным SVG (2026-12-12T12:38:43.378Z; версия: unknown)
+- **mode: Default** — Codex (2026-12-12T12:39:30.024Z; версия: unknown)
+- **model: GPT-6** — Рисунок жабки в SVG (2026-12-12T12:39:30.161Z; версия: unknown)
+- **tool: functions.exec, PowerShell, System.Drawing, Node.js** — Экспорт и проверка миниатюр, журнал (2026-12-12T12:39:30.309Z; версия: unknown)
+## 2026-12-12T12:41:24.199Z — 20261212124124198-8307efc3
+
+Скопировать PNG с жабкой в Загрузки
+
+[Работа](../../work/ostrovskysveta/20261212124124198-8307efc3.json) · [Решения](../../decisions/ostrovskysveta/20261212124124198-8307efc3.json) · [Инструменты](../../usage/ostrovskysveta/20261212124124198-8307efc3.json)
+
+- **skill: project-journal** — Журнал OnlyPlans (2026-12-12T12:41:47.496Z; версия: unknown)
+- **mode: Default** — Codex (2026-12-12T12:41:47.638Z; версия: unknown)
+- **model: GPT-6** — Выполнение запроса (2026-12-12T12:41:47.782Z; версия: unknown)
+- **tool: PowerShell, functions.exec, Node.js** — Копирование, проверка SHA-256 и журнал (2026-12-12T12:41:47.947Z; версия: unknown)
+## 2026-12-12T12:42:54.210Z — 20261212124254208-68b9ff8c
+
+Уточнить хост страницы кнопки Яндекс ID
+
+[Работа](../../work/ostrovskysveta/20261212124254208-68b9ff8c.json) · [Решения](../../decisions/ostrovskysveta/20261212124254208-68b9ff8c.json) · [Инструменты](../../usage/ostrovskysveta/20261212124254208-68b9ff8c.json)
+
+- **mode: Default** — Консультация (2026-12-12T12:43:25.742Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T12:43:25.880Z; версия: unknown)
+- **tool: PowerShell, Node.js, web.run** — Локальный адрес и документация Яндекса (2026-12-12T12:43:26.037Z; версия: unknown)
+## 2026-12-12T12:44:55.958Z — 20261212124455957-e8ec0ef8
+
+Уточнить ошибку Suggest Hostname на шаге регистрации Яндекс ID
+
+[Работа](../../work/ostrovskysveta/20261212124455957-e8ec0ef8.json) · [Решения](../../decisions/ostrovskysveta/20261212124455957-e8ec0ef8.json) · [Инструменты](../../usage/ostrovskysveta/20261212124455957-e8ec0ef8.json)
+
+- **mode: Default** — Консультация (2026-12-12T12:45:14.405Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T12:45:14.557Z; версия: unknown)
+- **tool: PowerShell, Node.js, web.run** — Проверка инструкции Яндекса (2026-12-12T12:45:14.699Z; версия: unknown)
+## 2026-12-12T12:45:55.292Z — 20261212124555290-f4ed78c0
+
+Уточнить минимальные права Яндекс ID для OnlyPlans
+
+[Работа](../../work/ostrovskysveta/20261212124555290-f4ed78c0.json) · [Решения](../../decisions/ostrovskysveta/20261212124555290-f4ed78c0.json) · [Инструменты](../../usage/ostrovskysveta/20261212124555290-f4ed78c0.json)
+
+- **mode: Default** — Консультация (2026-12-12T12:46:18.011Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T12:46:18.168Z; версия: unknown)
+- **tool: PowerShell, Node.js, web.run** — Сверка с кодом и документацией (2026-12-12T12:46:18.312Z; версия: unknown)
+## 2026-12-12T12:48:47.651Z — 20261212124847650-724c0d73
+
+Подключить зарегистрированный клиент Яндекс ID и проверить начало входа
+
+[Работа](../../work/ostrovskysveta/20261212124847650-724c0d73.json) · [Решения](../../decisions/ostrovskysveta/20261212124847650-724c0d73.json) · [Инструменты](../../usage/ostrovskysveta/20261212124847650-724c0d73.json)
+
+- **mode: Default** — Настройка локального входа (2026-12-12T12:48:56.012Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T12:48:56.166Z; версия: unknown)
+- **tool: PowerShell, Node.js, Git** — Настройка и проверка конфигурации (2026-12-12T12:48:56.324Z; версия: unknown)
+## 2026-12-12T12:55:44.615Z — 20261212125544614-7bb03a4a
+
+Добавление инициативы из заголовка роадмапа по макету
+
+[Работа](../../work/ostrovskysveta/20261212125544614-7bb03a4a.json) · [Решения](../../decisions/ostrovskysveta/20261212125544614-7bb03a4a.json) · [Инструменты](../../usage/ostrovskysveta/20261212125544614-7bb03a4a.json)
+
+- **mode: Default** — Реализация и тестирование (2026-12-12T12:55:58.057Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T12:55:58.206Z; версия: unknown)
+- **tool: PowerShell, Node.js, Git** — Проверка требований и реализация (2026-12-12T12:55:58.357Z; версия: unknown)
+- **tool: Chrome, Playwright Core, view_image, Invoke-WebRequest** — Тесты в отдельной базе, визуальная проверка и запуск (2026-12-12T12:58:11.448Z; версия: unknown)
+## 2026-12-12T13:05:02.907Z — 20261212130502905-315fdf17
+
+Библиотека этапов и шаблонов, карточка и магнитный предпросмотр
+
+[Работа](../../work/ostrovskysveta/20261212130502905-315fdf17.json) · [Решения](../../decisions/ostrovskysveta/20261212130502905-315fdf17.json) · [Инструменты](../../usage/ostrovskysveta/20261212130502905-315fdf17.json)
+
+- **mode: Default** — Разработка (2026-12-12T13:05:26.332Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T13:05:26.489Z; версия: unknown)
+- **tool: PowerShell, Node.js, Git, request_user_input_async** — Проверка БТ, уточнения и реализация (2026-12-12T13:05:26.641Z; версия: unknown)
+- **tool: Chrome, Playwright Core, view_image** — Проверка интерфейса и снимков в отдельном профиле, тест SQLite с имитацией Яндекса (2026-12-12T13:14:31.533Z; версия: unknown)
+- **tool: Invoke-WebRequest** — Проверка локального сервера (2026-12-12T13:14:56.997Z; версия: unknown)
+- **model: Codex (GPT-6)** — Реализация и тестирование (2026-12-12T13:16:21.872Z; версия: unknown)
+## 2026-12-12T13:42:24.181Z — 20261212134224179-d6d3a229
+
+Аудит по БТ и тестирование OnlyPlans
+
+[Работа](../../work/ostrovskysveta/20261212134224179-d6d3a229.json) · [Решения](../../decisions/ostrovskysveta/20261212134224179-d6d3a229.json) · [Инструменты](../../usage/ostrovskysveta/20261212134224179-d6d3a229.json)
+
+- **mode: Default** — Тестирование (2026-12-12T13:42:24.343Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T13:42:24.492Z; версия: unknown)
+- **tool: PowerShell, Node.js, Chrome, Playwright Core** — Проверка БТ и регрессии (2026-12-12T13:42:24.640Z; версия: unknown)
+- **tool: view_image** — Проверка мобильной карточки (2026-12-12T13:45:04.704Z; версия: unknown)
+## 2026-12-12T13:47:39.732Z — 20261212134739730-b4823565
+
+Исправление B1–B4 из проверки БТ
+
+[Работа](../../work/ostrovskysveta/20261212134739730-b4823565.json) · [Решения](../../decisions/ostrovskysveta/20261212134739730-b4823565.json) · [Инструменты](../../usage/ostrovskysveta/20261212134739730-b4823565.json)
+
+- **mode: Default** — Разработка (2026-12-12T13:47:39.915Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T13:47:40.072Z; версия: unknown)
+- **tool: PowerShell, Node.js, Chrome, Playwright Core** — Регрессия (2026-12-12T13:47:40.221Z; версия: unknown)
+- **tool: Invoke-WebRequest** — Проверка обновлённого локального сервера (2026-12-12T13:49:27.174Z; версия: unknown)
+## 2026-12-12T13:56:30.261Z — 20261212135630260-9b27a933
+
+Отправка проверенных изменений в GitHub
+
+[Работа](../../work/ostrovskysveta/20261212135630260-9b27a933.json) · [Решения](../../decisions/ostrovskysveta/20261212135630260-9b27a933.json) · [Инструменты](../../usage/ostrovskysveta/20261212135630260-9b27a933.json)
+
+- **mode: Default** — Публикация (2026-12-12T13:56:30.433Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T13:56:30.597Z; версия: unknown)
+- **tool: PowerShell, Git, Node.js** — Проверка состава и публикация (2026-12-12T13:56:30.760Z; версия: unknown)

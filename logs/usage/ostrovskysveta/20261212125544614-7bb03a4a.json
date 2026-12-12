@@ -1,0 +1,38 @@
+[
+  {
+    "ts": "2026-12-12T12:55:58.057Z",
+    "session_id": "20261212125544614-7bb03a4a",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Реализация и тестирование",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:55:58.206Z",
+    "session_id": "20261212125544614-7bb03a4a",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:55:58.357Z",
+    "session_id": "20261212125544614-7bb03a4a",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Node.js, Git",
+    "purpose": "Проверка требований и реализация",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:58:11.448Z",
+    "session_id": "20261212125544614-7bb03a4a",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "Chrome, Playwright Core, view_image, Invoke-WebRequest",
+    "purpose": "Тесты в отдельной базе, визуальная проверка и запуск",
+    "version": "unknown"
+  }
+]

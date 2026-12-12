@@ -1,0 +1,51 @@
+[hidden] { display: none !important }
+.entrance {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background: linear-gradient(135deg,#f3efff,#faf9fc 65%);
+}
+.panel, dialog {
+  width: min(440px,100%);
+  border: 1px solid var(--line);
+  padding: clamp(20px,5vw,36px);
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 16px 48px #30205610;
+  color: var(--ink);
+  font-size: 14px;
+}
+.brand { display:flex; align-items:center; gap:10px; font-size:19px; font-weight:700; margin-bottom:36px }
+.brand i { width:26px; height:26px; border-radius:6px; background:linear-gradient(white,white) 6px 6px/15px 3px no-repeat, linear-gradient(white,white) 6px 12px/10px 3px no-repeat, linear-gradient(white,white) 6px 18px/5px 3px no-repeat,var(--purple) }
+.panel p { font:400 14px/1.55 Inter; color:#67637a }
+.panel #notice, [role=alert] { color:#983721 }
+#notice:empty, .details [role=alert]:empty { display:none }
+.provider, .primary { display:block; text-align:center; text-decoration:none; padding:13px 15px; border-radius:9px; background:var(--purple); color:white; font-weight:600 }
+.provider { margin-top:26px; background:#151418 }
+.provider:hover { background:#343238 }
+#setup { margin-top:26px; background:var(--paper); padding:16px; border-radius:10px }
+#setup p { margin:8px 0 0; font-size:13px }
+code { display:block; overflow-wrap:anywhere; margin-top:6px; font-size:12px }
+form.details:not([hidden]) { display:flex; flex-direction:column; gap:16px; align-items:stretch; font:500 13px Inter }
+.details :is(input,textarea,select) { width:100%; margin-top:6px; border:1px solid #dcd7eb; border-radius:7px; padding:10px; color:var(--ink); font:400 14px Inter; resize:vertical }
+.details button { height:auto; min-height:36px }
+#leave { font-size:13px; padding:8px 10px; background:var(--soft) }
+.panel #leave { width:100%; margin-top:12px }
+.personal .workspace { margin-left:auto }
+.personal .tabs { display:none }
+.personal #leave { margin-left:12px }
+.personal .heading { height:auto; min-height:70px; padding-bottom:12px; border:0 }
+.actions { display:flex; flex-wrap:wrap; align-items:center; gap:10px; padding:4px 24px 12px; background:white; border-bottom:1px solid var(--line) }
+.actions button { padding:9px 12px; border:1px solid var(--line); font-size:13px }
+.actions button:hover { border-color:var(--accent) }
+button:disabled { opacity:.55; cursor:default }
+#sync { margin-left:auto; color:#41734e }
+dialog { max-height:90dvh; overflow:auto }
+dialog::backdrop { background:#23164345 }
+dialog h2 { margin:0 }
+.personal .initiative::after, .personal .timeline::after, .personal #rename:disabled svg { display:none }
+.personal .initiative div, .personal .person strong { white-space:normal; overflow-wrap:anywhere; display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden }
+.personal .person strong { -webkit-line-clamp:2 }
+@media(max-width:960px) { .personal #leave { margin-left:auto } }
+@media(max-width:680px) { .actions { padding-inline:12px } .actions button { font-size:12px; padding:8px } }

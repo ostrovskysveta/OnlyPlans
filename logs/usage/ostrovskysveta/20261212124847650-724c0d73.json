@@ -1,0 +1,29 @@
+[
+  {
+    "ts": "2026-12-12T12:48:56.012Z",
+    "session_id": "20261212124847650-724c0d73",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Настройка локального входа",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:48:56.166Z",
+    "session_id": "20261212124847650-724c0d73",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:48:56.324Z",
+    "session_id": "20261212124847650-724c0d73",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Node.js, Git",
+    "purpose": "Настройка и проверка конфигурации",
+    "version": "unknown"
+  }
+]

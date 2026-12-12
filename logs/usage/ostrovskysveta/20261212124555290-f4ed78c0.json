@@ -1,0 +1,29 @@
+[
+  {
+    "ts": "2026-12-12T12:46:18.011Z",
+    "session_id": "20261212124555290-f4ed78c0",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Консультация",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:46:18.168Z",
+    "session_id": "20261212124555290-f4ed78c0",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:46:18.312Z",
+    "session_id": "20261212124555290-f4ed78c0",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Node.js, web.run",
+    "purpose": "Сверка с кодом и документацией",
+    "version": "unknown"
+  }
+]

@@ -1,0 +1,255 @@
+{
+  "schema_version": 2,
+  "id": "20261212134224179-d6d3a229",
+  "participant": "ostrovskysveta",
+  "task": "Аудит по БТ и тестирование OnlyPlans",
+  "environment": "Codex GPT-6",
+  "started_at": "2026-12-12T13:42:24.181Z",
+  "ended_at": "2026-12-12T13:46:18.638Z",
+  "status": "closed",
+  "duration_sec": 234,
+  "tokens": {
+    "source": "estimated",
+    "total": 16042,
+    "range_low": 13117,
+    "range_high": 30252,
+    "scope": "observed_text",
+    "method": "characters-v1",
+    "evidence": "Доступные тексты запросов, ответов и инструментов; кириллица / 1.7, остальные символы / 4. Скрытый и повторно переданный контекст может быть не учтён. Это не billing usage."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "Аудит FR-01–13 и AC01–10. Из 16 дополнительных проверок 12 пройдены, 4 выявили дефекты. Добавлены отчёт и тесты без изменений приложения.",
+  "token_samples": [
+    {
+      "id": "t0",
+      "channel": "tool",
+      "chars": 7086,
+      "cyrillic_chars": 2987,
+      "other_chars": 4099,
+      "total": 2782,
+      "range_low": 2313,
+      "range_high": 5037
+    },
+    {
+      "id": "t1",
+      "channel": "tool",
+      "chars": 790,
+      "cyrillic_chars": 230,
+      "other_chars": 560,
+      "total": 276,
+      "range_low": 227,
+      "range_high": 510
+    },
+    {
+      "id": "t2",
+      "channel": "tool",
+      "chars": 2553,
+      "cyrillic_chars": 188,
+      "other_chars": 2365,
+      "total": 702,
+      "range_low": 567,
+      "range_high": 1371
+    },
+    {
+      "id": "t3",
+      "channel": "tool",
+      "chars": 6076,
+      "cyrillic_chars": 1796,
+      "other_chars": 4280,
+      "total": 2127,
+      "range_low": 1754,
+      "range_high": 3936
+    },
+    {
+      "id": "t4",
+      "channel": "tool",
+      "chars": 8760,
+      "cyrillic_chars": 137,
+      "other_chars": 8623,
+      "total": 2237,
+      "range_low": 1793,
+      "range_high": 4449
+    },
+    {
+      "id": "t5",
+      "channel": "tool",
+      "chars": 4770,
+      "cyrillic_chars": 750,
+      "other_chars": 4020,
+      "total": 1447,
+      "range_low": 1179,
+      "range_high": 2760
+    },
+    {
+      "id": "t6",
+      "channel": "tool",
+      "chars": 4251,
+      "cyrillic_chars": 48,
+      "other_chars": 4203,
+      "total": 1079,
+      "range_low": 864,
+      "range_high": 2150
+    },
+    {
+      "id": "t7",
+      "channel": "tool",
+      "chars": 1899,
+      "cyrillic_chars": 0,
+      "other_chars": 1899,
+      "total": 475,
+      "range_low": 379,
+      "range_high": 950
+    },
+    {
+      "id": "t8",
+      "channel": "tool",
+      "chars": 605,
+      "cyrillic_chars": 59,
+      "other_chars": 546,
+      "total": 172,
+      "range_low": 138,
+      "range_high": 332
+    },
+    {
+      "id": "t9",
+      "channel": "tool",
+      "chars": 706,
+      "cyrillic_chars": 59,
+      "other_chars": 647,
+      "total": 197,
+      "range_low": 158,
+      "range_high": 383
+    },
+    {
+      "id": "t10",
+      "channel": "tool",
+      "chars": 2995,
+      "cyrillic_chars": 1248,
+      "other_chars": 1747,
+      "total": 1171,
+      "range_low": 973,
+      "range_high": 2122
+    },
+    {
+      "id": "t11",
+      "channel": "tool",
+      "chars": 935,
+      "cyrillic_chars": 65,
+      "other_chars": 870,
+      "total": 256,
+      "range_low": 206,
+      "range_high": 500
+    },
+    {
+      "id": "t12",
+      "channel": "tool",
+      "chars": 3138,
+      "cyrillic_chars": 843,
+      "other_chars": 2295,
+      "total": 1070,
+      "range_low": 880,
+      "range_high": 1991
+    },
+    {
+      "id": "t13",
+      "channel": "tool",
+      "chars": 1113,
+      "cyrillic_chars": 71,
+      "other_chars": 1042,
+      "total": 303,
+      "range_low": 243,
+      "range_high": 592
+    },
+    {
+      "id": "t14",
+      "channel": "tool",
+      "chars": 2051,
+      "cyrillic_chars": 102,
+      "other_chars": 1949,
+      "total": 548,
+      "range_low": 440,
+      "range_high": 1077
+    },
+    {
+      "id": "t15",
+      "channel": "tool",
+      "chars": 240,
+      "cyrillic_chars": 61,
+      "other_chars": 179,
+      "total": 81,
+      "range_low": 66,
+      "range_high": 151
+    },
+    {
+      "id": "account",
+      "channel": "tool",
+      "chars": 50,
+      "cyrillic_chars": 0,
+      "other_chars": 50,
+      "total": 13,
+      "range_low": 10,
+      "range_high": 25
+    },
+    {
+      "id": "q",
+      "channel": "input",
+      "chars": 115,
+      "cyrillic_chars": 95,
+      "other_chars": 20,
+      "total": 61,
+      "range_low": 51,
+      "range_high": 105
+    },
+    {
+      "id": "a",
+      "channel": "output",
+      "chars": 188,
+      "cyrillic_chars": 139,
+      "other_chars": 49,
+      "total": 95,
+      "range_low": 79,
+      "range_high": 164
+    },
+    {
+      "id": "b",
+      "channel": "output",
+      "chars": 230,
+      "cyrillic_chars": 193,
+      "other_chars": 37,
+      "total": 123,
+      "range_low": 103,
+      "range_high": 212
+    },
+    {
+      "id": "c",
+      "channel": "output",
+      "chars": 297,
+      "cyrillic_chars": 255,
+      "other_chars": 42,
+      "total": 161,
+      "range_low": 135,
+      "range_high": 276
+    },
+    {
+      "id": "d",
+      "channel": "output",
+      "chars": 316,
+      "cyrillic_chars": 261,
+      "other_chars": 55,
+      "total": 168,
+      "range_low": 141,
+      "range_high": 289
+    },
+    {
+      "id": "reply",
+      "channel": "output",
+      "chars": 1032,
+      "cyrillic_chars": 707,
+      "other_chars": 325,
+      "total": 498,
+      "range_low": 418,
+      "range_high": 870
+    }
+  ]
+}

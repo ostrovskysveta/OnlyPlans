@@ -1,0 +1,345 @@
+{
+  "schema_version": 2,
+  "id": "20261212122350678-63f35d88",
+  "participant": "ostrovskysveta",
+  "task": "Яндекс ID и серверное сохранение роадмапа по БТ",
+  "environment": "Codex / GPT-6",
+  "started_at": "2026-12-12T12:23:50.680Z",
+  "ended_at": "2026-12-12T12:34:00.366Z",
+  "status": "closed",
+  "duration_sec": 610,
+  "tokens": {
+    "source": "estimated",
+    "total": 13105,
+    "range_low": 10744,
+    "range_high": 24501,
+    "scope": "observed_text",
+    "method": "characters-v1",
+    "evidence": "Доступные тексты запросов, ответов и инструментов; кириллица / 1.7, остальные символы / 4. Скрытый и повторно переданный контекст может быть не учтён. Это не billing usage."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "Сервер запущен локально. Яндекс ID с PKCE и SQLite, автосохранение и тесты. Проверены сценарии с имитацией Яндекса и 38 регрессионных проверок. Живой вход ждёт регистрации приложения.",
+  "token_samples": [
+    {
+      "id": "t0",
+      "channel": "tool",
+      "chars": 9000,
+      "cyrillic_chars": 6362,
+      "other_chars": 2638,
+      "total": 4402,
+      "range_low": 3708,
+      "range_high": 7681
+    },
+    {
+      "id": "t1",
+      "channel": "tool",
+      "chars": 10285,
+      "cyrillic_chars": 219,
+      "other_chars": 10066,
+      "total": 2646,
+      "range_low": 2122,
+      "range_high": 5252
+    },
+    {
+      "id": "t2",
+      "channel": "tool",
+      "chars": 6621,
+      "cyrillic_chars": 0,
+      "other_chars": 6621,
+      "total": 1656,
+      "range_low": 1324,
+      "range_high": 3311
+    },
+    {
+      "id": "t3",
+      "channel": "tool",
+      "chars": 28,
+      "cyrillic_chars": 0,
+      "other_chars": 28,
+      "total": 7,
+      "range_low": 5,
+      "range_high": 14
+    },
+    {
+      "id": "t11",
+      "channel": "tool",
+      "chars": 871,
+      "cyrillic_chars": 0,
+      "other_chars": 871,
+      "total": 218,
+      "range_low": 174,
+      "range_high": 436
+    },
+    {
+      "id": "t14",
+      "channel": "tool",
+      "chars": 1135,
+      "cyrillic_chars": 0,
+      "other_chars": 1135,
+      "total": 284,
+      "range_low": 227,
+      "range_high": 568
+    },
+    {
+      "id": "t16",
+      "channel": "tool",
+      "chars": 2260,
+      "cyrillic_chars": 0,
+      "other_chars": 2260,
+      "total": 565,
+      "range_low": 452,
+      "range_high": 1130
+    },
+    {
+      "id": "t17",
+      "channel": "tool",
+      "chars": 334,
+      "cyrillic_chars": 0,
+      "other_chars": 334,
+      "total": 84,
+      "range_low": 66,
+      "range_high": 167
+    },
+    {
+      "id": "t19",
+      "channel": "tool",
+      "chars": 206,
+      "cyrillic_chars": 0,
+      "other_chars": 206,
+      "total": 52,
+      "range_low": 41,
+      "range_high": 103
+    },
+    {
+      "id": "t20",
+      "channel": "tool",
+      "chars": 510,
+      "cyrillic_chars": 0,
+      "other_chars": 510,
+      "total": 128,
+      "range_low": 102,
+      "range_high": 255
+    },
+    {
+      "id": "t22",
+      "channel": "tool",
+      "chars": 50,
+      "cyrillic_chars": 0,
+      "other_chars": 50,
+      "total": 13,
+      "range_low": 10,
+      "range_high": 25
+    },
+    {
+      "id": "t23",
+      "channel": "tool",
+      "chars": 755,
+      "cyrillic_chars": 0,
+      "other_chars": 755,
+      "total": 189,
+      "range_low": 151,
+      "range_high": 378
+    },
+    {
+      "id": "t27",
+      "channel": "tool",
+      "chars": 260,
+      "cyrillic_chars": 0,
+      "other_chars": 260,
+      "total": 65,
+      "range_low": 52,
+      "range_high": 130
+    },
+    {
+      "id": "t28",
+      "channel": "tool",
+      "chars": 1136,
+      "cyrillic_chars": 527,
+      "other_chars": 609,
+      "total": 463,
+      "range_low": 385,
+      "range_high": 832
+    },
+    {
+      "id": "t29",
+      "channel": "tool",
+      "chars": 82,
+      "cyrillic_chars": 0,
+      "other_chars": 82,
+      "total": 21,
+      "range_low": 16,
+      "range_high": 41
+    },
+    {
+      "id": "t30",
+      "channel": "tool",
+      "chars": 845,
+      "cyrillic_chars": 0,
+      "other_chars": 845,
+      "total": 212,
+      "range_low": 169,
+      "range_high": 423
+    },
+    {
+      "id": "t31",
+      "channel": "tool",
+      "chars": 43,
+      "cyrillic_chars": 0,
+      "other_chars": 43,
+      "total": 11,
+      "range_low": 8,
+      "range_high": 22
+    },
+    {
+      "id": "t33",
+      "channel": "tool",
+      "chars": 522,
+      "cyrillic_chars": 0,
+      "other_chars": 522,
+      "total": 131,
+      "range_low": 104,
+      "range_high": 261
+    },
+    {
+      "id": "t34",
+      "channel": "tool",
+      "chars": 122,
+      "cyrillic_chars": 0,
+      "other_chars": 122,
+      "total": 31,
+      "range_low": 24,
+      "range_high": 61
+    },
+    {
+      "id": "t35",
+      "channel": "tool",
+      "chars": 436,
+      "cyrillic_chars": 0,
+      "other_chars": 436,
+      "total": 109,
+      "range_low": 87,
+      "range_high": 218
+    },
+    {
+      "id": "t36",
+      "channel": "tool",
+      "chars": 122,
+      "cyrillic_chars": 0,
+      "other_chars": 122,
+      "total": 31,
+      "range_low": 24,
+      "range_high": 61
+    },
+    {
+      "id": "t37",
+      "channel": "tool",
+      "chars": 346,
+      "cyrillic_chars": 0,
+      "other_chars": 346,
+      "total": 87,
+      "range_low": 69,
+      "range_high": 173
+    },
+    {
+      "id": "q",
+      "channel": "input",
+      "chars": 297,
+      "cyrillic_chars": 246,
+      "other_chars": 51,
+      "total": 158,
+      "range_low": 133,
+      "range_high": 272
+    },
+    {
+      "id": "q2",
+      "channel": "input",
+      "chars": 117,
+      "cyrillic_chars": 102,
+      "other_chars": 15,
+      "total": 64,
+      "range_low": 54,
+      "range_high": 110
+    },
+    {
+      "id": "a",
+      "channel": "output",
+      "chars": 244,
+      "cyrillic_chars": 190,
+      "other_chars": 54,
+      "total": 126,
+      "range_low": 105,
+      "range_high": 217
+    },
+    {
+      "id": "b",
+      "channel": "output",
+      "chars": 342,
+      "cyrillic_chars": 261,
+      "other_chars": 81,
+      "total": 174,
+      "range_low": 146,
+      "range_high": 302
+    },
+    {
+      "id": "c",
+      "channel": "output",
+      "chars": 226,
+      "cyrillic_chars": 190,
+      "other_chars": 36,
+      "total": 121,
+      "range_low": 102,
+      "range_high": 208
+    },
+    {
+      "id": "d",
+      "channel": "output",
+      "chars": 277,
+      "cyrillic_chars": 222,
+      "other_chars": 55,
+      "total": 145,
+      "range_low": 122,
+      "range_high": 250
+    },
+    {
+      "id": "e",
+      "channel": "output",
+      "chars": 243,
+      "cyrillic_chars": 196,
+      "other_chars": 47,
+      "total": 128,
+      "range_low": 107,
+      "range_high": 220
+    },
+    {
+      "id": "f",
+      "channel": "output",
+      "chars": 335,
+      "cyrillic_chars": 264,
+      "other_chars": 71,
+      "total": 174,
+      "range_low": 146,
+      "range_high": 300
+    },
+    {
+      "id": "g",
+      "channel": "output",
+      "chars": 283,
+      "cyrillic_chars": 215,
+      "other_chars": 68,
+      "total": 144,
+      "range_low": 121,
+      "range_high": 249
+    },
+    {
+      "id": "ans",
+      "channel": "output",
+      "chars": 1097,
+      "cyrillic_chars": 565,
+      "other_chars": 532,
+      "total": 466,
+      "range_low": 388,
+      "range_high": 831
+    }
+  ]
+}

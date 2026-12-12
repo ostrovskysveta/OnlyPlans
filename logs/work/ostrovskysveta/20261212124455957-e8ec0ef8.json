@@ -1,0 +1,65 @@
+{
+  "schema_version": 2,
+  "id": "20261212124455957-e8ec0ef8",
+  "participant": "ostrovskysveta",
+  "task": "Уточнить ошибку Suggest Hostname на шаге регистрации Яндекс ID",
+  "environment": "Codex / GPT-6",
+  "started_at": "2026-12-12T12:44:55.958Z",
+  "ended_at": "2026-12-12T12:45:15.682Z",
+  "status": "closed",
+  "duration_sec": 20,
+  "tokens": {
+    "source": "estimated",
+    "total": 923,
+    "range_low": 766,
+    "range_high": 1664,
+    "scope": "observed_text",
+    "method": "characters-v1",
+    "evidence": "Доступные тексты запросов, ответов и инструментов; кириллица / 1.7, остальные символы / 4. Скрытый и повторно переданный контекст может быть не учтён. Это не billing usage."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "Уточнено заполнение поля по скриншоту. Форму не меняли.",
+  "token_samples": [
+    {
+      "id": "a",
+      "channel": "output",
+      "chars": 155,
+      "cyrillic_chars": 95,
+      "other_chars": 60,
+      "total": 71,
+      "range_low": 59,
+      "range_high": 125
+    },
+    {
+      "id": "t",
+      "channel": "tool",
+      "chars": 28,
+      "cyrillic_chars": 0,
+      "other_chars": 28,
+      "total": 7,
+      "range_low": 5,
+      "range_high": 14
+    },
+    {
+      "id": "w",
+      "channel": "tool",
+      "chars": 1731,
+      "cyrillic_chars": 724,
+      "other_chars": 1007,
+      "total": 678,
+      "range_low": 563,
+      "range_high": 1228
+    },
+    {
+      "id": "r",
+      "channel": "output",
+      "chars": 389,
+      "cyrillic_chars": 205,
+      "other_chars": 184,
+      "total": 167,
+      "range_low": 139,
+      "range_high": 297
+    }
+  ]
+}

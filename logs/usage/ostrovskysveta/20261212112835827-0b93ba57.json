@@ -1,0 +1,38 @@
+[
+  {
+    "ts": "2026-12-12T11:28:42.131Z",
+    "session_id": "20261212112835827-0b93ba57",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Учёт работы",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:29:53.592Z",
+    "session_id": "20261212112835827-0b93ba57",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Консультация",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:29:53.722Z",
+    "session_id": "20261212112835827-0b93ba57",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell",
+    "purpose": "Git, Git Credential Manager, rg, Node.js и журнал",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:29:53.856Z",
+    "session_id": "20261212112835827-0b93ba57",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "web.run",
+    "purpose": "Проверка тарифов",
+    "version": "unknown"
+  }
+]

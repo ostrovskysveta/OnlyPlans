@@ -1,0 +1,56 @@
+[
+  {
+    "ts": "2026-12-12T13:05:26.332Z",
+    "session_id": "20261212130502905-315fdf17",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Разработка",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T13:05:26.489Z",
+    "session_id": "20261212130502905-315fdf17",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T13:05:26.641Z",
+    "session_id": "20261212130502905-315fdf17",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Node.js, Git, request_user_input_async",
+    "purpose": "Проверка БТ, уточнения и реализация",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T13:14:31.533Z",
+    "session_id": "20261212130502905-315fdf17",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "Chrome, Playwright Core, view_image",
+    "purpose": "Проверка интерфейса и снимков в отдельном профиле, тест SQLite с имитацией Яндекса",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T13:14:56.997Z",
+    "session_id": "20261212130502905-315fdf17",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "Invoke-WebRequest",
+    "purpose": "Проверка локального сервера",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T13:16:21.872Z",
+    "session_id": "20261212130502905-315fdf17",
+    "participant": "ostrovskysveta",
+    "kind": "model",
+    "name": "Codex (GPT-6)",
+    "purpose": "Реализация и тестирование",
+    "version": "unknown"
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "schema_version": 2,
+  "id": "20261212124254208-68b9ff8c",
+  "participant": "ostrovskysveta",
+  "task": "Уточнить хост страницы кнопки Яндекс ID",
+  "environment": "Codex / GPT-6",
+  "started_at": "2026-12-12T12:42:54.210Z",
+  "ended_at": "2026-12-12T12:43:27.400Z",
+  "status": "closed",
+  "duration_sec": 33,
+  "tokens": {
+    "source": "estimated",
+    "total": 2727,
+    "range_low": 2275,
+    "range_high": 4853,
+    "scope": "observed_text",
+    "method": "characters-v1",
+    "evidence": "Доступные тексты запросов, ответов и инструментов; кириллица / 1.7, остальные символы / 4. Скрытый и повторно переданный контекст может быть не учтён. Это не billing usage."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "Разъяснены хост и Redirect URI. Настройки не изменялись.",
+  "token_samples": [
+    {
+      "id": "q",
+      "channel": "input",
+      "chars": 70,
+      "cyrillic_chars": 58,
+      "other_chars": 12,
+      "total": 38,
+      "range_low": 31,
+      "range_high": 64
+    },
+    {
+      "id": "a",
+      "channel": "output",
+      "chars": 144,
+      "cyrillic_chars": 94,
+      "other_chars": 50,
+      "total": 68,
+      "range_low": 57,
+      "range_high": 119
+    },
+    {
+      "id": "t",
+      "channel": "tool",
+      "chars": 70,
+      "cyrillic_chars": 0,
+      "other_chars": 70,
+      "total": 18,
+      "range_low": 14,
+      "range_high": 35
+    },
+    {
+      "id": "w",
+      "channel": "tool",
+      "chars": 3769,
+      "cyrillic_chars": 1993,
+      "other_chars": 1776,
+      "total": 1617,
+      "range_low": 1351,
+      "range_high": 2881
+    },
+    {
+      "id": "w2",
+      "channel": "tool",
+      "chars": 900,
+      "cyrillic_chars": 550,
+      "other_chars": 350,
+      "total": 412,
+      "range_low": 345,
+      "range_high": 725
+    },
+    {
+      "id": "w3",
+      "channel": "tool",
+      "chars": 1125,
+      "cyrillic_chars": 510,
+      "other_chars": 615,
+      "total": 454,
+      "range_low": 378,
+      "range_high": 818
+    },
+    {
+      "id": "reply",
+      "channel": "output",
+      "chars": 267,
+      "cyrillic_chars": 155,
+      "other_chars": 112,
+      "total": 120,
+      "range_low": 99,
+      "range_high": 211
+    }
+  ]
+}
