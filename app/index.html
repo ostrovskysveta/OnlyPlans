@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>OnlyPlans · Roadmap</title>
   <link rel="stylesheet" href="roadmap.css">
+  <script defer src="hypnotoad.js"></script>
   <script defer src="roadmap.js"></script>
+  <link rel="stylesheet" href="period.css">
+  <script defer src="period.js"></script>
 </head>
 <body>
   <header>
@@ -20,6 +23,7 @@
   </header>
   <main>
     <section class="heading">
+      <div class="view-tools" hidden>Same roadmap <button id="reset-period">Reset filters</button></div>
       <h1><button id="rename" title="Rename roadmap">
         <span id="name" dir="auto">Роадмап команды Актимель</span>
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2 14 1-4 8-9 3 3-8 9zM8 4l4 4"/></svg>
@@ -30,26 +34,52 @@
         <button type="button" id="cancel">Cancel</button>
         <small id="hint"></small>
       </form>
-      <small role="status"></small>
+
     </section>
+    <div id="storage-error" role="alert"></div>
     <div class="toolbar">
-      <span class="dates">Nov 02 – Jan 25<svg viewBox="0 0 16 16"><path d="M3 3h10v11H3zM2 7h12M5 1v4m6-4v4"/></svg></span>
-      <div class="segments"><span>Initiatives</span><span>People</span></div>
+      <button class="dates" popovertarget="period"><span></span><svg viewBox="0 0 16 16"><path d="M3 3h10v11H3zM2 7h12M5 1v4m6-4v4"/></svg></button>
+      <div class="segments" role="group" aria-label="Group tasks by">
+        <button data-view="initiatives" aria-pressed="true">Initiatives</button>
+        <button data-view="people" aria-pressed="false">People</button>
+      </div>
     </div>
-    <section class="timeline" aria-label="Roadmap timeline">
-      <div class="labels">INITIATIVES <span>+</span></div>
-      <div class="scroll" tabindex="0" aria-label="Weeks">
-        <div class="calendar">
-          <div class="months"><span>November</span><span>December</span><span>January</span></div>
-          <div class="weeks">
-            <span>02–08 Nov</span><span>09–15 Nov</span><span>16–22 Nov</span><span>23–29 Nov</span>
-            <span>30 Nov–06 Dec</span><span>07–13 Dec</span><span>14–20 Dec</span><span>21–27 Dec</span>
-            <span>28 Dec–03 Jan</span><span>04–10 Jan</span><span>11–17 Jan</span><span>18–24 Jan</span>
-          </div>
-          <div class="today">18 Nov</div>
+    <section id="period" popover role="dialog" aria-labelledby="period-title">
+      <div class="period-body">
+        <div class="period-top">
+          <h2 id="period-title">Roadmap period</h2>
+          <span>Today · Nov 26, 2026</span>
         </div>
+        <p id="prompt"></p>
+        <div class="fields">
+          <div>Start date<button id="start" aria-label="Start date"></button></div>
+          <div>End date<button id="end" aria-label="End date"></button></div>
+        </div>
+        <div class="pickers">
+          <button id="prev" aria-label="Previous month">‹</button>
+          <button id="next" aria-label="Next month">›</button>
+          <div class="month"></div>
+          <div class="month"></div>
+        </div>
+        <p id="note"></p>
+      </div>
+      <div class="period-actions">
+        <span id="count" aria-live="polite"></span>
+        <button popovertarget="period" popovertargetaction="hide">Cancel</button>
+        <button id="apply">Apply</button>
       </div>
     </section>
+    <section class="timeline" aria-label="Roadmap timeline">
+      <div class="labels"></div>
+      <div class="scroll" tabindex="0" aria-label="Timeline dates">
+        <div class="calendar"></div>
+      </div>
+    </section>
+    <footer class="legend" hidden>
+      <span>Same initiatives. Same dates. Grouped by people.</span>
+      Color identifies the initiative · Each bar shows a person&rsquo;s contribution window
+      <p>Overlaps indicate concurrent commitments, not confirmed overload. Availability and allocation are not set.</p>
+    </footer>
   </main>
 </body>
 </html>

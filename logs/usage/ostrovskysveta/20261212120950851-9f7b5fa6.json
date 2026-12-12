@@ -1,0 +1,29 @@
+[
+  {
+    "ts": "2026-12-12T12:10:09.190Z",
+    "session_id": "20261212120950851-9f7b5fa6",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Уточнение требований",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:10:09.325Z",
+    "session_id": "20261212120950851-9f7b5fa6",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:10:09.463Z",
+    "session_id": "20261212120950851-9f7b5fa6",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Git, Node.js, request_user_input_async",
+    "purpose": "Проверка требований и запрос согласования",
+    "version": "unknown"
+  }
+]
