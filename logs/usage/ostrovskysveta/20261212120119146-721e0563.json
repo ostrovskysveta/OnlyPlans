@@ -1,0 +1,38 @@
+[
+  {
+    "ts": "2026-12-12T12:01:30.391Z",
+    "session_id": "20261212120119146-721e0563",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Проверка до слияния",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:01:30.531Z",
+    "session_id": "20261212120119146-721e0563",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:01:30.670Z",
+    "session_id": "20261212120119146-721e0563",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Git, Node.js",
+    "purpose": "Анализ сценариев и данных",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:04:45.146Z",
+    "session_id": "20261212120119146-721e0563",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "Chrome, Playwright Core, view_image",
+    "purpose": "Изолированные проверки в браузере и анализ снимка",
+    "version": "unknown"
+  }
+]

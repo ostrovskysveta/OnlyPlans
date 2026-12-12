@@ -60,14 +60,15 @@ small { grid-column: 1/-1; margin-left: 8px; font: 400 11px/14px Inter; color: v
 .dates, .segments { height: 36px; border-radius: 7px }
 .dates { width: 178px; padding: 0 10px 0 13px; justify-content: space-between; border: 1px solid var(--line); background: white }
 .segments { background: var(--soft) }
-.segments span { padding: 11px 14px; width: 100px; line-height: 14px }
-.segments span:first-child { width: 112px; border-radius: 7px; color: var(--accent); background: #efe9fc }
+.segments button { text-align: left; padding: 11px 14px; width: 100px; line-height: 14px }
+.segments button:first-child { width: 112px }
+.segments button[aria-pressed=true] { border-radius: 7px; color: var(--accent); background: #efe9fc }
 .timeline { display: grid; grid-template-columns: var(--side) minmax(0,1fr); color: var(--muted); font-size: 10px }
-.labels, .calendar { height: max(449px, calc(100dvh - 319px)); background: var(--rows) 0 63px / 100% calc(100% - 63px) no-repeat; border-bottom: 1px solid var(--line) }
-.labels { position: relative; display: block; padding: 26px 0 0 24px; border-right: 1px solid var(--line); font-weight: 600 }
-.labels span { position: absolute; right: 22px; top: 19px; font: 22px Inter }
+.labels, .calendar { height: max(var(--content-height), calc(100dvh - 319px)); background: var(--rows) 0 63px / 100% calc(100% - 63px) no-repeat; border-bottom: 1px solid var(--line) }
+.labels { position: relative; display: block; padding-top: 63px; border-right: 1px solid var(--line); font-weight: 600 }
+.labels .plus { position: absolute; right: 22px; top: 19px; font: 22px Inter }
 .scroll { overflow-x: auto; padding-bottom: 42px }
-@media (min-width: 1468px) {
+@media (min-width: 1482px) {
   .timeline::after {
     content: "";
     grid-column: 2;
@@ -80,17 +81,6 @@ small { grid-column: 1/-1; margin-left: 8px; font: 400 11px/14px Inter; color: v
 .scroll::-webkit-scrollbar { height: 5px }
 .scroll::-webkit-scrollbar-track { background: #edeaf3; border-radius: 6px; margin-right: 24px }
 .scroll::-webkit-scrollbar-thumb { background: #cfc9df; border-radius: 6px }
-.calendar { min-width: 1176px; position: relative; font-weight: 400 }
-.calendar::before {
-  content: ""; position: absolute; inset: 63px 0 0; max-width: 1176px;
-  background: repeating-linear-gradient(90deg, #f0edf8 0 1px, transparent 1px 98px);
-}
-.months { display: grid; grid-template-columns: 406px 434px 1fr; height: 100%; font: 600 12px Inter; color: var(--ink) }
-.months span { padding: 10px 13px; border-left: 1px solid var(--line); z-index: 1 }
-.weeks { display: flex; position: absolute; top: 40px; left: 14px; line-height: 13px }
-.weeks span { width: 98px }
-.today { position: absolute; top: 4px; left: 200px; width: 49px; text-align: center; background: var(--purple); border-radius: 5px; color: white; font: 500 9px/22px Inter }
-.today::after { content: ""; position: absolute; top: 29px; left: 24px; width: 1.5px; height: max(415px, calc(100dvh - 353px)); background: var(--accent) }
 @media (max-width: 960px) {
   .workspace, strong::after { display: none }
   .tabs { gap: 8px; margin-right: 12px }
@@ -103,9 +93,9 @@ small { grid-column: 1/-1; margin-left: 8px; font: 400 11px/14px Inter; color: v
   .heading { padding-inline: 5px }
   h1, input { font-size: 18px }
   form:not([hidden]) { grid-template-columns: minmax(0,1fr) 48px 52px; column-gap: 4px }
-  .segments span, .segments span:first-child, .dates { width: auto; padding-inline: 7px; font-size: 11px }
+  .segments button, .segments button:first-child, .dates { width: auto; padding-inline: 7px; font-size: 11px }
   .dates { gap: 4px }
-  .labels { padding-left: 12px }
-  .labels span { right: 8px }
+
+  .labels .plus { right: 8px }
   small { font-size: 10px }
 }

@@ -4,25 +4,44 @@ const editor = document.querySelector('form');
 const input = editor.querySelector('input');
 const save = document.querySelector('#save');
 const hint = document.querySelector('#hint');
-const statusMessage = document.querySelector('[role=status]');
-const key = 'onlyplans.roadmap.name';
-const example = 'Роадмап команды Дизайн';
+const demo = new URLSearchParams(location.search).get('demo') === 'hypnotoad';
+const prefix = demo ? 'onlyplans.hypnotoad.' : 'onlyplans.';
+const example = demo ? 'Гипножаба · Q4' : 'Роадмап команды Дизайн';
+const storageError = document.querySelector('#storage-error');
+const unsaved = new Set();
 
-try {
-  title.textContent = localStorage.getItem(key)?.trim() || title.textContent;
-} catch {
-  // Storage may be disabled for local files.
+function readSetting(key) {
+  try {
+    return localStorage.getItem(prefix + key);
+  } catch {
+    storageError.textContent = 'Browser storage unavailable. Changes may be lost on reload.';
+    return null;
+  }
 }
 
+function saveSetting(key, value, label) {
+  try {
+    if (value === null) localStorage.removeItem(prefix + key);
+    else localStorage.setItem(prefix + key, value);
+    unsaved.delete(label);
+  } catch {
+    unsaved.add(label);
+  }
+  storageError.textContent = unsaved.size
+    ? 'Could not save ' + [...unsaved].join(', ') + '. Changes apply to this session only.'
+    : '';
+}
+
+title.textContent = readSetting('roadmap.name')?.trim() || (demo ? hypnotoad.name : title.textContent);
 function updateEditor() {
   save.disabled = !input.value.trim();
   hint.textContent = save.disabled
-    ? 'Press R or click the field to preview typing · Esc to cancel'
+    ? 'Click the field to preview typing · Esc to cancel'
     : 'Enter to save · Esc to cancel';
 }
 
 rename.addEventListener('click', () => {
-  statusMessage.textContent = '';
+
   rename.parentElement.hidden = true;
   editor.hidden = false;
   input.value = title.textContent;
@@ -43,11 +62,7 @@ editor.addEventListener('submit', event => {
   const value = input.value.trim();
   if (!value) return;
   title.textContent = value;
-  try {
-    localStorage.setItem(key, value);
-  } catch {
-    statusMessage.textContent = 'Browser storage unavailable. Name changed for this session only.';
-  }
+  saveSetting('roadmap.name', value, 'roadmap name');
   finish();
 });
 
@@ -79,10 +94,4 @@ input.addEventListener('mousedown', event => {
 editor.addEventListener('keydown', event => {
   if (event.isComposing) return;
   if (event.key === 'Escape') finish();
-  if (event.target === input && !input.value && event.key.toLowerCase() === 'r' &&
-      !event.ctrlKey && !event.altKey && !event.metaKey) {
-    event.preventDefault();
-    preview();
-    input.select();
-  }
 });

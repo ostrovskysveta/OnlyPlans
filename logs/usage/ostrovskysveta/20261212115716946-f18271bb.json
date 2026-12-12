@@ -1,0 +1,38 @@
+[
+  {
+    "ts": "2026-12-12T11:57:32.017Z",
+    "session_id": "20261212115716946-f18271bb",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Разработка",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:57:32.147Z",
+    "session_id": "20261212115716946-f18271bb",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:57:32.283Z",
+    "session_id": "20261212115716946-f18271bb",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Git, Node.js",
+    "purpose": "Проверка проекта и реализация",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:59:46.912Z",
+    "session_id": "20261212115716946-f18271bb",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "Chrome, Playwright Core, view_image",
+    "purpose": "Сверка видов, сроков, календаря и переименования",
+    "version": "unknown"
+  }
+]

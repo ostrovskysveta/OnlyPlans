@@ -174,3 +174,52 @@ Integrate analytics kit and required GitHub check
 - **mode: Default** — Публикация (2026-12-12T11:47:17.090Z; версия: unknown)
 - **skill: project-journal** — Проверка журналов (2026-12-12T11:47:17.220Z; версия: unknown)
 - **tool: PowerShell, Node.js, Git, Playwright Core, Chrome** — Проверка и отправка ветки (2026-12-12T11:47:17.345Z; версия: unknown)
+## 2026-12-12T11:51:29.856Z — 20261212115129855-a14a4b3e
+
+Выбор периода и обновление шкалы роадмапа
+
+[Работа](../../work/ostrovskysveta/20261212115129855-a14a4b3e.json) · [Решения](../../decisions/ostrovskysveta/20261212115129855-a14a4b3e.json) · [Инструменты](../../usage/ostrovskysveta/20261212115129855-a14a4b3e.json)
+
+- **mode: Default** — Разработка (2026-12-12T11:51:39.324Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T11:51:39.451Z; версия: unknown)
+- **tool: PowerShell, Git, Node.js** — Проверка проекта и реализация (2026-12-12T11:51:39.584Z; версия: unknown)
+- **tool: Chrome, Playwright Core, view_image** — Проверка календаря на широком и мобильном экранах, сопоставление с макетами, регрессия переименования (2026-12-12T11:54:26.441Z; версия: unknown)
+## 2026-12-12T11:57:16.948Z — 20261212115716946-f18271bb
+
+Отображение задач по инициативам и людям
+
+[Работа](../../work/ostrovskysveta/20261212115716946-f18271bb.json) · [Решения](../../decisions/ostrovskysveta/20261212115716946-f18271bb.json) · [Инструменты](../../usage/ostrovskysveta/20261212115716946-f18271bb.json)
+
+- **mode: Default** — Разработка (2026-12-12T11:57:32.017Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T11:57:32.147Z; версия: unknown)
+- **tool: PowerShell, Git, Node.js** — Проверка проекта и реализация (2026-12-12T11:57:32.283Z; версия: unknown)
+- **tool: Chrome, Playwright Core, view_image** — Сверка видов, сроков, календаря и переименования (2026-12-12T11:59:46.912Z; версия: unknown)
+## 2026-12-12T12:01:19.147Z — 20261212120119146-721e0563
+
+Проверка прототипа по бизнес-требованиям на Гипножабе
+
+[Работа](../../work/ostrovskysveta/20261212120119146-721e0563.json) · [Решения](../../decisions/ostrovskysveta/20261212120119146-721e0563.json) · [Инструменты](../../usage/ostrovskysveta/20261212120119146-721e0563.json)
+
+- **mode: Default** — Проверка до слияния (2026-12-12T12:01:30.391Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T12:01:30.531Z; версия: unknown)
+- **tool: PowerShell, Git, Node.js** — Анализ сценариев и данных (2026-12-12T12:01:30.670Z; версия: unknown)
+- **tool: Chrome, Playwright Core, view_image** — Изолированные проверки в браузере и анализ снимка (2026-12-12T12:04:45.146Z; версия: unknown)
+## 2026-12-12T12:09:50.853Z — 20261212120950851-9f7b5fa6
+
+Уточнить спорные решения перед исправлением дефектов Гипножабы
+
+[Работа](../../work/ostrovskysveta/20261212120950851-9f7b5fa6.json) · [Решения](../../decisions/ostrovskysveta/20261212120950851-9f7b5fa6.json) · [Инструменты](../../usage/ostrovskysveta/20261212120950851-9f7b5fa6.json)
+
+- **mode: Default** — Уточнение требований (2026-12-12T12:10:09.190Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T12:10:09.325Z; версия: unknown)
+- **tool: PowerShell, Git, Node.js, request_user_input_async** — Проверка требований и запрос согласования (2026-12-12T12:10:09.463Z; версия: unknown)
+## 2026-12-12T12:11:32.901Z — 20261212121132900-46c2c990
+
+Исправить дефекты по согласованным решениям и повторить тесты Гипножабы
+
+[Работа](../../work/ostrovskysveta/20261212121132900-46c2c990.json) · [Решения](../../decisions/ostrovskysveta/20261212121132900-46c2c990.json) · [Инструменты](../../usage/ostrovskysveta/20261212121132900-46c2c990.json)
+
+- **mode: Default** — Исправление и проверка (2026-12-12T12:11:44.560Z; версия: unknown)
+- **skill: project-journal** — Журнал (2026-12-12T12:11:44.710Z; версия: unknown)
+- **tool: PowerShell, Git, Node.js** — Исходный код, данные и проверки (2026-12-12T12:11:44.860Z; версия: unknown)
+- **tool: Chrome, Playwright Core, view_image, Compress-Archive** — Повторная проверка, просмотр снимков, архив (2026-12-12T12:15:22.496Z; версия: unknown)

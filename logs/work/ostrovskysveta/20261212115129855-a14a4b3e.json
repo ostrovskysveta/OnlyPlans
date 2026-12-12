@@ -1,0 +1,155 @@
+{
+  "schema_version": 2,
+  "id": "20261212115129855-a14a4b3e",
+  "participant": "ostrovskysveta",
+  "task": "Выбор периода и обновление шкалы роадмапа",
+  "environment": "Codex / GPT-6",
+  "started_at": "2026-12-12T11:51:29.856Z",
+  "ended_at": "2026-12-12T11:54:50.758Z",
+  "status": "closed",
+  "duration_sec": 201,
+  "tokens": {
+    "source": "estimated",
+    "total": 2384,
+    "range_low": 1943,
+    "range_high": 4497,
+    "scope": "observed_text",
+    "method": "characters-v1",
+    "evidence": "Доступные тексты запросов, ответов и инструментов; кириллица / 1.7, остальные символы / 4. Скрытый и повторно переданный контекст может быть не учтён. Это не billing usage."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "Реализован выбор периода с пересчётом шкалы и сохранением в браузере. В Chrome проверены основной сценарий, отмена, один день, смена года, мобильный экран и переименование. Подготовлен локальный ZIP.",
+  "token_samples": [
+    {
+      "id": "tool0",
+      "channel": "tool",
+      "chars": 4029,
+      "cyrillic_chars": 0,
+      "other_chars": 4029,
+      "total": 1008,
+      "range_low": 805,
+      "range_high": 2015
+    },
+    {
+      "id": "tool1",
+      "channel": "tool",
+      "chars": 1184,
+      "cyrillic_chars": 548,
+      "other_chars": 636,
+      "total": 482,
+      "range_low": 401,
+      "range_high": 866
+    },
+    {
+      "id": "tool2",
+      "channel": "tool",
+      "chars": 172,
+      "cyrillic_chars": 0,
+      "other_chars": 172,
+      "total": 43,
+      "range_low": 34,
+      "range_high": 86
+    },
+    {
+      "id": "tool6",
+      "channel": "tool",
+      "chars": 64,
+      "cyrillic_chars": 0,
+      "other_chars": 64,
+      "total": 16,
+      "range_low": 12,
+      "range_high": 32
+    },
+    {
+      "id": "tool7",
+      "channel": "tool",
+      "chars": 271,
+      "cyrillic_chars": 0,
+      "other_chars": 271,
+      "total": 68,
+      "range_low": 54,
+      "range_high": 136
+    },
+    {
+      "id": "tool8",
+      "channel": "tool",
+      "chars": 76,
+      "cyrillic_chars": 0,
+      "other_chars": 76,
+      "total": 19,
+      "range_low": 15,
+      "range_high": 38
+    },
+    {
+      "id": "tool9",
+      "channel": "tool",
+      "chars": 172,
+      "cyrillic_chars": 0,
+      "other_chars": 172,
+      "total": 43,
+      "range_low": 34,
+      "range_high": 86
+    },
+    {
+      "id": "q",
+      "channel": "input",
+      "chars": 31,
+      "cyrillic_chars": 26,
+      "other_chars": 5,
+      "total": 17,
+      "range_low": 14,
+      "range_high": 29
+    },
+    {
+      "id": "a",
+      "channel": "output",
+      "chars": 190,
+      "cyrillic_chars": 137,
+      "other_chars": 53,
+      "total": 94,
+      "range_low": 79,
+      "range_high": 164
+    },
+    {
+      "id": "b",
+      "channel": "output",
+      "chars": 199,
+      "cyrillic_chars": 155,
+      "other_chars": 44,
+      "total": 103,
+      "range_low": 86,
+      "range_high": 177
+    },
+    {
+      "id": "c",
+      "channel": "output",
+      "chars": 208,
+      "cyrillic_chars": 158,
+      "other_chars": 50,
+      "total": 106,
+      "range_low": 89,
+      "range_high": 183
+    },
+    {
+      "id": "d",
+      "channel": "output",
+      "chars": 232,
+      "cyrillic_chars": 174,
+      "other_chars": 58,
+      "total": 117,
+      "range_low": 98,
+      "range_high": 203
+    },
+    {
+      "id": "reply",
+      "channel": "output",
+      "chars": 667,
+      "cyrillic_chars": 297,
+      "other_chars": 370,
+      "total": 268,
+      "range_low": 222,
+      "range_high": 482
+    }
+  ]
+}
