@@ -1,0 +1,155 @@
+{
+  "schema_version": 2,
+  "id": "20261212125544614-7bb03a4a",
+  "participant": "ostrovskysveta",
+  "task": "Добавление инициативы из заголовка роадмапа по макету",
+  "environment": "Codex / GPT-6",
+  "started_at": "2026-12-12T12:55:44.615Z",
+  "ended_at": "2026-12-12T12:58:28.636Z",
+  "status": "closed",
+  "duration_sec": 164,
+  "tokens": {
+    "source": "estimated",
+    "total": 6472,
+    "range_low": 5214,
+    "range_high": 12656,
+    "scope": "observed_text",
+    "method": "characters-v1",
+    "evidence": "Доступные тексты запросов, ответов и инструментов; кириллица / 1.7, остальные символы / 4. Скрытый и повторно переданный контекст может быть не учтён. Это не billing usage."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "Добавлена кнопка и диалог инициативы. Проверены сохранение и выбор строки для этапа, оба демо, 38 регрессионных проверок и серверные тесты. Сервер обновлён. Без публикации.",
+  "token_samples": [
+    {
+      "id": "t0",
+      "channel": "tool",
+      "chars": 6802,
+      "cyrillic_chars": 301,
+      "other_chars": 6501,
+      "total": 1803,
+      "range_low": 1450,
+      "range_high": 3552
+    },
+    {
+      "id": "t1",
+      "channel": "tool",
+      "chars": 10803,
+      "cyrillic_chars": 182,
+      "other_chars": 10621,
+      "total": 2763,
+      "range_low": 2215,
+      "range_high": 5493
+    },
+    {
+      "id": "t6",
+      "channel": "tool",
+      "chars": 1832,
+      "cyrillic_chars": 87,
+      "other_chars": 1745,
+      "total": 488,
+      "range_low": 392,
+      "range_high": 960
+    },
+    {
+      "id": "t7",
+      "channel": "tool",
+      "chars": 2455,
+      "cyrillic_chars": 135,
+      "other_chars": 2320,
+      "total": 660,
+      "range_low": 531,
+      "range_high": 1295
+    },
+    {
+      "id": "t9",
+      "channel": "tool",
+      "chars": 255,
+      "cyrillic_chars": 0,
+      "other_chars": 255,
+      "total": 64,
+      "range_low": 51,
+      "range_high": 128
+    },
+    {
+      "id": "t10",
+      "channel": "tool",
+      "chars": 95,
+      "cyrillic_chars": 0,
+      "other_chars": 95,
+      "total": 24,
+      "range_low": 19,
+      "range_high": 48
+    },
+    {
+      "id": "t12",
+      "channel": "tool",
+      "chars": 207,
+      "cyrillic_chars": 0,
+      "other_chars": 207,
+      "total": 52,
+      "range_low": 41,
+      "range_high": 104
+    },
+    {
+      "id": "t13",
+      "channel": "tool",
+      "chars": 57,
+      "cyrillic_chars": 0,
+      "other_chars": 57,
+      "total": 15,
+      "range_low": 11,
+      "range_high": 29
+    },
+    {
+      "id": "q",
+      "channel": "input",
+      "chars": 51,
+      "cyrillic_chars": 43,
+      "other_chars": 8,
+      "total": 28,
+      "range_low": 23,
+      "range_high": 47
+    },
+    {
+      "id": "a",
+      "channel": "output",
+      "chars": 196,
+      "cyrillic_chars": 132,
+      "other_chars": 64,
+      "total": 94,
+      "range_low": 78,
+      "range_high": 164
+    },
+    {
+      "id": "b",
+      "channel": "output",
+      "chars": 263,
+      "cyrillic_chars": 196,
+      "other_chars": 67,
+      "total": 133,
+      "range_low": 111,
+      "range_high": 230
+    },
+    {
+      "id": "c",
+      "channel": "output",
+      "chars": 211,
+      "cyrillic_chars": 170,
+      "other_chars": 41,
+      "total": 111,
+      "range_low": 93,
+      "range_high": 191
+    },
+    {
+      "id": "reply",
+      "channel": "output",
+      "chars": 498,
+      "cyrillic_chars": 332,
+      "other_chars": 166,
+      "total": 237,
+      "range_low": 199,
+      "range_high": 415
+    }
+  ]
+}

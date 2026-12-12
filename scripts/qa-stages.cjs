@@ -1,0 +1,77 @@
+const assert=require('node:assert/strict');
+const {chromium}=require(process.env.PLAYWRIGHT_CORE || 'playwright-core');
+const {pathToFileURL}=require('node:url');
+const {resolve}=require('node:path');
+(async()=>{
+  const browser=await chromium.launch({channel:'chrome',headless:true});
+  const p=await browser.newPage({viewport:{width:1512,height:960}});
+  const errors=[];
+  p.on('pageerror',e=>{errors.push(e.message);console.error(e.message)});
+  p.setDefaultTimeout(3000);
+  const shot=name=>p.screenshot({path:'work/stages/'+name+'.png'});
+  const drag=async(loc,x,y)=>{
+    const r=await loc.boundingBox();
+    await p.mouse.move(r.x+r.width/2,r.y+r.height/2);
+    await p.mouse.down();
+    await p.mouse.move(x,y,{steps:10});
+  };
+  const row=i=>p.locator('.stage[data-project="'+i+'"]');
+  const url=pathToFileURL(resolve('app/index.html')).href;
+  try {
+    await p.goto(url);
+    const unaffected=await row(1).evaluateAll(bars=>bars.map(b=>b.offsetLeft));
+    await p.click('#library');
+    await shot('library');
+    assert.equal(await p.locator('.preset').count(),9);
+    await p.fill('#catalog input','analytics');
+    const card=p.locator('.preset');
+    assert.equal(await card.count(),1);
+    await drag(card,490,335);
+    await shot('insert');
+    assert.match(await p.innerText('#drag-label'),/Analytics.*Nov 16.*Nov 22.*7 days/);
+    await p.keyboard.press('Escape');
+    await p.mouse.up();
+    assert.equal(await row(0).count(),5);
+    await drag(card,490,335);
+    await p.mouse.up();
+    await p.reload();
+    assert.equal(await row(0).count(),6);
+    assert.match(await row(0).nth(1).innerText(),/Analytics/);
+    const grip=row(0).first().locator('.resize-grip');
+    const r=await grip.boundingBox();
+    await drag(grip,r.x+r.width/2+42,r.y+10);
+    await shot('resize');
+    assert.match(await p.innerText('#drag-label'),/14 → 17 days/);
+    await p.mouse.up();
+    await p.reload();
+    assert.deepEqual(await row(1).evaluateAll(bars=>bars.map(b=>b.offsetLeft)),unaffected);
+    await row(0).first().click();
+    await shot('details');
+    assert.equal(await p.inputValue('#stage-form [name=end]'),'2026-11-18');
+    await p.fill('#stage-form [name=label]','Research edited');
+    await p.click('#stage-form [type=submit]');
+    await p.reload();
+    assert.match(await row(0).first().innerText(),/Research edited/);
+    await p.click('#library');
+    await p.click('#templates');
+    await shot('templates');
+    const workflows=p.locator('.workflow');
+    assert.equal(await workflows.count(),4);
+    assert.match(await workflows.last().innerText(),/72 days/);
+    await drag(workflows.first(),490,815);
+    assert.equal(await p.locator('.projection.selected').count(),3);
+    await p.mouse.up();
+    await p.reload();
+    // The last stage moves beyond the displayed period, but stays in the plan.
+    const stored=await p.evaluate(()=>JSON.parse(readSetting('schedule')).rows[5]);
+    assert.equal(stored.length,8);
+    assert.deepEqual(stored.slice(1,4).map(t=>t.to-t.from+1),[10,10,5]);
+    await p.goto(url+'?demo=hypnotoad');
+    assert.equal(await p.getAttribute('#magnet','aria-pressed'),'false');
+    await p.click('#magnet');
+    assert.equal(await p.getAttribute('#magnet','aria-pressed'),'false');
+    assert.deepEqual(errors,[]);
+    console.log('Chrome stage scenarios passed');
+  } catch(e) {await shot('failed');throw e}
+  finally {await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});

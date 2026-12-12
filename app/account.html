@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OnlyPlans · Вход</title>
+  <link rel="stylesheet" href="roadmap.css">
+</head>
+<body class="entrance">
+  <main class="panel">
+    <div class="brand"><i></i>OnlyPlans</div>
+    <section id="login" hidden>
+      <h1>Войти в OnlyPlans</h1>
+      <p>Откройте свой роадмап или создайте первый план. При первом входе мы создадим учётную запись OnlyPlans.</p>
+      <a class="provider" href="/auth/yandex">Войти с Яндекс ID</a>
+      <div id="setup" hidden>
+        <b>Яндекс ID ещё не подключён</b>
+        <p>Зарегистрируйте веб-приложение с этим Redirect URI</p>
+        <code></code>
+        <p>Укажите Client ID в файле .env и перезапустите сервер. Инструкция в docs/yandex.md.</p>
+      </div>
+    </section>
+    <section id="first" hidden>
+      <h1>Первый роадмап</h1>
+      <p>Вы станете владельцем плана. Его название и описание можно изменить позже.</p>
+      <form class="details">
+        <label>Название<input name="name" maxlength="120" placeholder="Например, мобильный банк" required></label>
+        <label>Описание · необязательно<textarea name="description" rows="3" maxlength="2000"></textarea></label>
+        <button class="primary">Создать роадмап</button>
+      </form>
+      <button id="leave">Выйти</button>
+    </section>
+    <p role="alert" id="notice"></p>
+  </main>
+</body>
+</html>

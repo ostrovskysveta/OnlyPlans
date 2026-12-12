@@ -1,0 +1,38 @@
+[
+  {
+    "ts": "2026-12-12T12:24:28.571Z",
+    "session_id": "20261212122350678-63f35d88",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Разработка и тесты",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:24:28.712Z",
+    "session_id": "20261212122350678-63f35d88",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:24:28.850Z",
+    "session_id": "20261212122350678-63f35d88",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Git, Node.js, web.run, request_user_input_async",
+    "purpose": "Анализ БТ, документации Яндекса и проекта",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:33:25.886Z",
+    "session_id": "20261212122350678-63f35d88",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "SQLite, Chrome, Playwright Core, Invoke-WebRequest, Start-Process",
+    "purpose": "Серверная база, автоматические и локальные проверки, запуск сервера",
+    "version": "unknown"
+  }
+]

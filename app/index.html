@@ -8,6 +8,9 @@
   <script defer src="hypnotoad.js"></script>
   <script defer src="roadmap.js"></script>
   <link rel="stylesheet" href="period.css">
+  <link rel="stylesheet" href="stages.css">
+  <script defer src="schedule.js"></script>
+  <script defer src="stages.js"></script>
   <script defer src="period.js"></script>
 </head>
 <body>
@@ -16,7 +19,7 @@
     <div class="tabs">
       <span class="active">Roadmap</span>
       <span><svg viewBox="0 0 16 16"><path d="M2 14V7h3v7m1 0V3h3v11m2 0V9h2v5"/></svg>Resources</span>
-      <span><svg viewBox="0 0 16 16"><path d="M2 3h2v11H2zM6 3h2v11H6zM9 4l2-1 4 10-2 1z"/></svg>Library</span>
+      <button id="library"><svg viewBox="0 0 16 16"><path d="M2 3h2v11H2zM6 3h2v11H6zM9 4l2-1 4 10-2 1z"/></svg>Library</button>
     </div>
     <span class="workspace">Shared workspace</span>
     <span class="profile">My profile<svg viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg></span>
@@ -24,6 +27,11 @@
   <main>
     <section class="heading">
       <div class="view-tools" hidden>Same roadmap <button id="reset-period">Reset filters</button></div>
+      <div class="stage-tools">
+        <span id="range-label"></span>
+        <button id="open-library">Stage library <span>⌄</span></button>
+        <button id="new-initiative">Add initiative <span>+</span></button>
+      </div>
       <h1><button id="rename" title="Rename roadmap">
         <span id="name" dir="auto">Роадмап команды Актимель</span>
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2 14 1-4 8-9 3 3-8 9zM8 4l4 4"/></svg>
@@ -75,11 +83,79 @@
         <div class="calendar"></div>
       </div>
     </section>
+    <div class="stage-footer">
+      <span>Discovery</span><span>Delivery</span>
+      <button id="magnet" aria-pressed="false">Magnetic timeline</button>
+    </div>
     <footer class="legend" hidden>
       <span>Same initiatives. Same dates. Grouped by people.</span>
       Color identifies the initiative · Each bar shows a person&rsquo;s contribution window
       <p>Overlaps indicate concurrent commitments, not confirmed overload. Availability and allocation are not set.</p>
     </footer>
   </main>
+  <dialog id="initiative-dialog" aria-labelledby="initiative-title" lang="ru">
+    <form>
+      <h2 id="initiative-title">Новая инициатива</h2>
+      <label>Название
+        <input name="initiativeName" placeholder="Например, обновление онбординга" maxlength="120" required autofocus>
+      </label>
+      <label>Описание <span>· необязательно</span>
+        <textarea name="summary" rows="4" maxlength="2000" placeholder="Цель и ожидаемый результат"></textarea>
+      </label>
+      <p>Сроки инициативы определяются её этапами.</p>
+      <div role="alert"></div>
+      <div class="initiative-actions">
+        <button type="button">Отмена</button>
+        <button type="submit" disabled>Добавить</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="initiative-info" aria-labelledby="initiative-heading" lang="ru">
+    <h2 id="initiative-heading"></h2>
+    <p></p>
+    <button>Закрыть</button>
+  </dialog>
+  <aside id="stage-panel" aria-labelledby="panel-title" hidden>
+    <div class="panel-top">
+      <button id="close-panel" aria-label="Close">×</button>
+      <h2 id="panel-title"></h2>
+      <div id="panel-subtitle"></div>
+    </div>
+    <div id="catalog">
+      <div class="drag-help"><b>Drag onto an existing initiative</b>Drop onto a date or click to choose the details.</div>
+      <div class="library-tabs">
+        <button id="presets">Stage presets</button>
+        <button id="templates">Workflow templates</button>
+      </div>
+      <input id="stage-search" type="search" aria-label="Search stage presets" placeholder="Search stage presets...">
+      <div id="cards"></div>
+      <div class="catalog-end"><button id="custom-stage">+ Create custom stage</button>
+        <p>Instances stay independent of their template.</p>
+      </div>
+    </div>
+    <form id="stage-form" hidden>
+      <fieldset>
+        <label>Stage name<input name="label" maxlength="120" required></label>
+        <label>Initiative<select name="project" required></select></label>
+        <label>Stage type<select name="type"></select></label>
+        <label>Category<select name="category"><option>Discovery</option><option>Delivery</option></select></label>
+        <div class="stage-dates">
+          <label>Start date<input name="start" type="date" min="1900-01-01" max="2100-12-31" required></label>
+          <label>End date<input name="end" type="date" min="1900-01-01" max="2100-12-31" required></label>
+        </div>
+        <label>Assignees<input name="owners" placeholder="Names separated by commas" list="owner-names"></label>
+        <datalist id="owner-names"></datalist>
+        <div id="sequence"></div>
+      </fieldset>
+      <div class="stage-apply">
+        <label class="move-rule"><input type="checkbox" name="magnet">Move following stages
+          <span>Roadmap setting · shifts stay within each initiative</span></label>
+        <div id="stage-error" role="alert"></div>
+        <button type="submit">Save changes</button>
+      </div>
+    </form>
+  </aside>
+  <div id="stage-message" role="status" hidden></div>
+  <div id="drag-label" hidden></div>
 </body>
 </html>

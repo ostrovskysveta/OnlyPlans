@@ -1,0 +1,12 @@
+[
+  {
+    "ts": "2026-12-12T12:45:14.856Z",
+    "session_id": "20261212124455957-e8ec0ef8",
+    "participant": "ostrovskysveta",
+    "context": "Форма отклоняет IP в Suggest Hostname",
+    "choice": "Оставить пустым",
+    "alternatives": "Подбор другого хоста",
+    "reason": "Виджет не используется, пример Яндекса допускает пустое значение",
+    "consequences": "Redirect URI остаётся прежним"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "ts": "2026-12-12T12:46:18.462Z",
+    "session_id": "20261212124555290-f4ed78c0",
+    "participant": "ostrovskysveta",
+    "context": "Права OAuth",
+    "choice": "Только login:info",
+    "alternatives": "Дополнительные разрешения",
+    "reason": "Сервер использует ID",
+    "consequences": "Остальные поля оставить пустыми"
+  }
+]

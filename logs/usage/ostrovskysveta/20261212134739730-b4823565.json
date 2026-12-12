@@ -1,0 +1,38 @@
+[
+  {
+    "ts": "2026-12-12T13:47:39.915Z",
+    "session_id": "20261212134739730-b4823565",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Разработка",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T13:47:40.072Z",
+    "session_id": "20261212134739730-b4823565",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T13:47:40.221Z",
+    "session_id": "20261212134739730-b4823565",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Node.js, Chrome, Playwright Core",
+    "purpose": "Регрессия",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T13:49:27.174Z",
+    "session_id": "20261212134739730-b4823565",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "Invoke-WebRequest",
+    "purpose": "Проверка обновлённого локального сервера",
+    "version": "unknown"
+  }
+]

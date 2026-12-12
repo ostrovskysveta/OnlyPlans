@@ -1,0 +1,75 @@
+{
+  "schema_version": 2,
+  "id": "20261212113017113-34ad2bfb",
+  "participant": "ostrovskysveta",
+  "task": "Рекомендации по передаче дизайна из закрытого пространства",
+  "environment": "Codex / GPT-6",
+  "started_at": "2026-12-12T11:30:17.115Z",
+  "ended_at": "2026-12-12T11:30:46.437Z",
+  "status": "closed",
+  "duration_sec": 29,
+  "tokens": {
+    "source": "estimated",
+    "total": 1181,
+    "range_low": 986,
+    "range_high": 2075,
+    "scope": "observed_text",
+    "method": "characters-v1",
+    "evidence": "Доступные тексты запросов, ответов и инструментов; кириллица / 1.7, остальные символы / 4. Скрытый и повторно переданный контекст может быть не учтён. Это не billing usage."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "Подготовлены рекомендации и запрос для внутреннего ИИ. Макеты не передавались.",
+  "token_samples": [
+    {
+      "id": "tool0",
+      "channel": "tool",
+      "chars": 224,
+      "cyrillic_chars": 0,
+      "other_chars": 224,
+      "total": 56,
+      "range_low": 44,
+      "range_high": 112
+    },
+    {
+      "id": "tool1",
+      "channel": "tool",
+      "chars": 138,
+      "cyrillic_chars": 0,
+      "other_chars": 138,
+      "total": 35,
+      "range_low": 27,
+      "range_high": 69
+    },
+    {
+      "id": "q",
+      "channel": "input",
+      "chars": 254,
+      "cyrillic_chars": 203,
+      "other_chars": 51,
+      "total": 133,
+      "range_low": 111,
+      "range_high": 229
+    },
+    {
+      "id": "a",
+      "channel": "output",
+      "chars": 161,
+      "cyrillic_chars": 112,
+      "other_chars": 49,
+      "total": 79,
+      "range_low": 65,
+      "range_high": 137
+    },
+    {
+      "id": "reply",
+      "channel": "output",
+      "chars": 1768,
+      "cyrillic_chars": 1287,
+      "other_chars": 481,
+      "total": 878,
+      "range_low": 739,
+      "range_high": 1528
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "schema_version": 2,
+  "id": "20261212134739730-b4823565",
+  "participant": "ostrovskysveta",
+  "task": "Исправление B1–B4 из проверки БТ",
+  "environment": "Codex GPT-6",
+  "started_at": "2026-12-12T13:47:39.732Z",
+  "ended_at": "2026-12-12T13:49:44.722Z",
+  "status": "closed",
+  "duration_sec": 125,
+  "tokens": {
+    "source": "estimated",
+    "total": 4700,
+    "range_low": 3790,
+    "range_high": 9140,
+    "scope": "observed_text",
+    "method": "characters-v1",
+    "evidence": "Доступные тексты запросов, ответов и инструментов; кириллица / 1.7, остальные символы / 4. Скрытый и повторно переданный контекст может быть не учтён. Это не billing usage."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "B1–B4 исправлены. 18 проверок БТ и 38 проверок Гипножабы прошли. Тесты сервера, аккаунта и библиотеки успешны. Обновлён локальный сервер.",
+  "token_samples": [
+    {
+      "id": "t0",
+      "channel": "tool",
+      "chars": 4498,
+      "cyrillic_chars": 0,
+      "other_chars": 4498,
+      "total": 1125,
+      "range_low": 899,
+      "range_high": 2249
+    },
+    {
+      "id": "t1",
+      "channel": "tool",
+      "chars": 6883,
+      "cyrillic_chars": 0,
+      "other_chars": 6883,
+      "total": 1721,
+      "range_low": 1376,
+      "range_high": 3442
+    },
+    {
+      "id": "t2",
+      "channel": "tool",
+      "chars": 442,
+      "cyrillic_chars": 0,
+      "other_chars": 442,
+      "total": 111,
+      "range_low": 88,
+      "range_high": 221
+    },
+    {
+      "id": "t3",
+      "channel": "tool",
+      "chars": 497,
+      "cyrillic_chars": 0,
+      "other_chars": 497,
+      "total": 125,
+      "range_low": 99,
+      "range_high": 249
+    },
+    {
+      "id": "t4",
+      "channel": "tool",
+      "chars": 1099,
+      "cyrillic_chars": 78,
+      "other_chars": 1021,
+      "total": 302,
+      "range_low": 243,
+      "range_high": 589
+    },
+    {
+      "id": "t5",
+      "channel": "tool",
+      "chars": 1208,
+      "cyrillic_chars": 78,
+      "other_chars": 1130,
+      "total": 329,
+      "range_low": 265,
+      "range_high": 643
+    },
+    {
+      "id": "t6",
+      "channel": "tool",
+      "chars": 643,
+      "cyrillic_chars": 83,
+      "other_chars": 560,
+      "total": 189,
+      "range_low": 153,
+      "range_high": 363
+    },
+    {
+      "id": "restart",
+      "channel": "tool",
+      "chars": 75,
+      "cyrillic_chars": 0,
+      "other_chars": 75,
+      "total": 19,
+      "range_low": 15,
+      "range_high": 38
+    },
+    {
+      "id": "q",
+      "channel": "input",
+      "chars": 53,
+      "cyrillic_chars": 41,
+      "other_chars": 12,
+      "total": 28,
+      "range_low": 22,
+      "range_high": 47
+    },
+    {
+      "id": "a",
+      "channel": "output",
+      "chars": 236,
+      "cyrillic_chars": 185,
+      "other_chars": 51,
+      "total": 122,
+      "range_low": 102,
+      "range_high": 211
+    },
+    {
+      "id": "b",
+      "channel": "output",
+      "chars": 290,
+      "cyrillic_chars": 241,
+      "other_chars": 49,
+      "total": 155,
+      "range_low": 130,
+      "range_high": 266
+    },
+    {
+      "id": "c",
+      "channel": "output",
+      "chars": 251,
+      "cyrillic_chars": 188,
+      "other_chars": 63,
+      "total": 127,
+      "range_low": 106,
+      "range_high": 220
+    },
+    {
+      "id": "reply",
+      "channel": "output",
+      "chars": 684,
+      "cyrillic_chars": 519,
+      "other_chars": 165,
+      "total": 347,
+      "range_low": 292,
+      "range_high": 602
+    }
+  ]
+}

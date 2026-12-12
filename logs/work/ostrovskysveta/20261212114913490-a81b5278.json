@@ -1,0 +1,155 @@
+{
+  "schema_version": 2,
+  "id": "20261212114913490-a81b5278",
+  "participant": "ostrovskysveta",
+  "task": "Включить прототип переименования в main на GitHub",
+  "environment": "Codex / GPT-6",
+  "started_at": "2026-12-12T11:49:13.491Z",
+  "ended_at": "2026-12-12T11:50:57.262Z",
+  "status": "closed",
+  "duration_sec": 104,
+  "tokens": {
+    "source": "estimated",
+    "total": 1381,
+    "range_low": 1106,
+    "range_high": 2698,
+    "scope": "observed_text",
+    "method": "characters-v1",
+    "evidence": "Доступные тексты запросов, ответов и инструментов; кириллица / 1.7, остальные символы / 4. Скрытый и повторно переданный контекст может быть не учтён. Это не billing usage."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "PR №15 объединён после Analytics. main и origin/main на 33d334c. Локальные записи сохранены.",
+  "token_samples": [
+    {
+      "id": "tool0",
+      "channel": "tool",
+      "chars": 1219,
+      "cyrillic_chars": 0,
+      "other_chars": 1219,
+      "total": 305,
+      "range_low": 243,
+      "range_high": 610
+    },
+    {
+      "id": "tool1",
+      "channel": "tool",
+      "chars": 586,
+      "cyrillic_chars": 0,
+      "other_chars": 586,
+      "total": 147,
+      "range_low": 117,
+      "range_high": 293
+    },
+    {
+      "id": "tool2",
+      "channel": "tool",
+      "chars": 305,
+      "cyrillic_chars": 0,
+      "other_chars": 305,
+      "total": 77,
+      "range_low": 61,
+      "range_high": 153
+    },
+    {
+      "id": "tool3",
+      "channel": "tool",
+      "chars": 468,
+      "cyrillic_chars": 0,
+      "other_chars": 468,
+      "total": 117,
+      "range_low": 93,
+      "range_high": 234
+    },
+    {
+      "id": "tool4",
+      "channel": "tool",
+      "chars": 240,
+      "cyrillic_chars": 0,
+      "other_chars": 240,
+      "total": 60,
+      "range_low": 48,
+      "range_high": 120
+    },
+    {
+      "id": "tool5",
+      "channel": "tool",
+      "chars": 218,
+      "cyrillic_chars": 0,
+      "other_chars": 218,
+      "total": 55,
+      "range_low": 43,
+      "range_high": 109
+    },
+    {
+      "id": "tool6",
+      "channel": "tool",
+      "chars": 111,
+      "cyrillic_chars": 0,
+      "other_chars": 111,
+      "total": 28,
+      "range_low": 22,
+      "range_high": 56
+    },
+    {
+      "id": "tool7",
+      "channel": "tool",
+      "chars": 419,
+      "cyrillic_chars": 0,
+      "other_chars": 419,
+      "total": 105,
+      "range_low": 83,
+      "range_high": 210
+    },
+    {
+      "id": "tool8",
+      "channel": "tool",
+      "chars": 857,
+      "cyrillic_chars": 0,
+      "other_chars": 857,
+      "total": 215,
+      "range_low": 171,
+      "range_high": 429
+    },
+    {
+      "id": "q",
+      "channel": "input",
+      "chars": 27,
+      "cyrillic_chars": 21,
+      "other_chars": 6,
+      "total": 14,
+      "range_low": 11,
+      "range_high": 24
+    },
+    {
+      "id": "a",
+      "channel": "output",
+      "chars": 159,
+      "cyrillic_chars": 104,
+      "other_chars": 55,
+      "total": 75,
+      "range_low": 63,
+      "range_high": 132
+    },
+    {
+      "id": "b",
+      "channel": "output",
+      "chars": 187,
+      "cyrillic_chars": 120,
+      "other_chars": 67,
+      "total": 88,
+      "range_low": 73,
+      "range_high": 154
+    },
+    {
+      "id": "reply",
+      "channel": "output",
+      "chars": 263,
+      "cyrillic_chars": 85,
+      "other_chars": 178,
+      "total": 95,
+      "range_low": 78,
+      "range_high": 174
+    }
+  ]
+}

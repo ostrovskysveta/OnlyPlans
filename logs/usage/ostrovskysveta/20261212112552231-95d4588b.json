@@ -1,0 +1,29 @@
+[
+  {
+    "ts": "2026-12-12T11:25:59.695Z",
+    "session_id": "20261212112552231-95d4588b",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Проверка папки",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:25:59.825Z",
+    "session_id": "20261212112552231-95d4588b",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Учёт проверки",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:25:59.965Z",
+    "session_id": "20261212112552231-95d4588b",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Git, Node.js",
+    "purpose": "Поиск ссылок, инвентаризация файлов и журнал",
+    "version": "unknown"
+  }
+]

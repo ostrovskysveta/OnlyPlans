@@ -1,0 +1,47 @@
+[
+  {
+    "ts": "2026-12-12T12:37:19.394Z",
+    "session_id": "20261212123713153-2209dded",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал проекта",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:37:19.545Z",
+    "session_id": "20261212123713153-2209dded",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "imagegen",
+    "purpose": "Генерация логотипа",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:38:08.878Z",
+    "session_id": "20261212123713153-2209dded",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Работа в Codex",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:38:09.026Z",
+    "session_id": "20261212123713153-2209dded",
+    "participant": "ostrovskysveta",
+    "kind": "model",
+    "name": "GPT-6",
+    "purpose": "Подготовка логотипа",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:38:09.161Z",
+    "session_id": "20261212123713153-2209dded",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Git Credential Manager, Node.js, System.Drawing, functions.exec",
+    "purpose": "Проверка логина, журнал, экспорт PNG и просмотр миниатюры",
+    "version": "unknown"
+  }
+]

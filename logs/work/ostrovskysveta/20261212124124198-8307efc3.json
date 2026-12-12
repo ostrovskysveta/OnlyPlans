@@ -1,0 +1,75 @@
+{
+  "schema_version": 2,
+  "id": "20261212124124198-8307efc3",
+  "participant": "ostrovskysveta",
+  "task": "Скопировать PNG с жабкой в Загрузки",
+  "environment": "Codex / GPT-6",
+  "started_at": "2026-12-12T12:41:24.199Z",
+  "ended_at": "2026-12-12T12:41:52.409Z",
+  "status": "closed",
+  "duration_sec": 28,
+  "tokens": {
+    "source": "estimated",
+    "total": 181,
+    "range_low": 146,
+    "range_high": 337,
+    "scope": "observed_text",
+    "method": "characters-v1",
+    "evidence": "Доступные тексты запросов, ответов и инструментов; кириллица / 1.7, остальные символы / 4. Скрытый и повторно переданный контекст может быть не учтён. Это не billing usage."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "PNG в Загрузках, 79257 байт, SHA-256 совпадает с исходником.",
+  "token_samples": [
+    {
+      "id": "request",
+      "channel": "input",
+      "chars": 23,
+      "cyrillic_chars": 18,
+      "other_chars": 5,
+      "total": 12,
+      "range_low": 10,
+      "range_high": 21
+    },
+    {
+      "id": "progress",
+      "channel": "output",
+      "chars": 119,
+      "cyrillic_chars": 78,
+      "other_chars": 41,
+      "total": 57,
+      "range_low": 47,
+      "range_high": 99
+    },
+    {
+      "id": "lookup",
+      "channel": "tool",
+      "chars": 140,
+      "cyrillic_chars": 0,
+      "other_chars": 140,
+      "total": 35,
+      "range_low": 28,
+      "range_high": 70
+    },
+    {
+      "id": "copy",
+      "channel": "tool",
+      "chars": 162,
+      "cyrillic_chars": 0,
+      "other_chars": 162,
+      "total": 41,
+      "range_low": 32,
+      "range_high": 81
+    },
+    {
+      "id": "final",
+      "channel": "output",
+      "chars": 100,
+      "cyrillic_chars": 32,
+      "other_chars": 68,
+      "total": 36,
+      "range_low": 29,
+      "range_high": 66
+    }
+  ]
+}

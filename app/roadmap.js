@@ -4,13 +4,19 @@ const editor = document.querySelector('form');
 const input = editor.querySelector('input');
 const save = document.querySelector('#save');
 const hint = document.querySelector('#hint');
-const demo = new URLSearchParams(location.search).get('demo') === 'hypnotoad';
+const account = JSON.parse(document.querySelector('#boot')?.textContent || 'null');
+const demo = !account && new URLSearchParams(location.search).get('demo') === 'hypnotoad';
 const prefix = demo ? 'onlyplans.hypnotoad.' : 'onlyplans.';
 const example = demo ? 'Гипножаба · Q4' : 'Роадмап команды Дизайн';
 const storageError = document.querySelector('#storage-error');
 const unsaved = new Set();
 
 function readSetting(key) {
+  if (account) {
+    if (key === 'roadmap.name') return account.plan.name;
+    if (key === 'view') return account.preferences?.view;
+    return JSON.stringify(account.preferences?.period ?? null);
+  }
   try {
     return localStorage.getItem(prefix + key);
   } catch {
@@ -20,6 +26,17 @@ function readSetting(key) {
 }
 
 function saveSetting(key, value, label) {
+  if (account) {
+    if (key === 'roadmap.name') {
+      account.plan.name = value;
+      account.changed('plan');
+    } else {
+      if (key === 'view') account.preferences.view = value;
+      else account.preferences.period = value ? JSON.parse(value) : account.defaultPeriod;
+      account.changed('preferences');
+    }
+    return;
+  }
   try {
     if (value === null) localStorage.removeItem(prefix + key);
     else localStorage.setItem(prefix + key, value);
@@ -35,6 +52,10 @@ function saveSetting(key, value, label) {
 title.textContent = readSetting('roadmap.name')?.trim() || (demo ? hypnotoad.name : title.textContent);
 function updateEditor() {
   save.disabled = !input.value.trim();
+  if (account) {
+    hint.textContent = 'Enter — сохранить · Esc — отменить';
+    return;
+  }
   hint.textContent = save.disabled
     ? 'Click the field to preview typing · Esc to cancel'
     : 'Enter to save · Esc to cancel';
@@ -48,7 +69,7 @@ rename.addEventListener('click', () => {
   input.focus();
   input.select();
   updateEditor();
-  hint.textContent = 'Backspace or click to clear · Esc to cancel';
+  if (!account) hint.textContent = 'Backspace or click to clear · Esc to cancel';
 });
 
 function finish() {
@@ -77,7 +98,7 @@ function preview() {
 
 // Check the selection before the browser moves the caret on click.
 input.addEventListener('mousedown', event => {
-  if (event.button !== 0) return;
+  if (account || event.button !== 0) return;
   if (!input.value) {
     event.preventDefault();
     input.focus();

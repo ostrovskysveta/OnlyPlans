@@ -1,0 +1,12 @@
+[
+  {
+    "ts": "2026-12-12T12:43:26.181Z",
+    "session_id": "20261212124254208-68b9ff8c",
+    "participant": "ostrovskysveta",
+    "context": "Регистрация OAuth",
+    "choice": "Необязательный хост виджета пропустить, при необходимости использовать локальное имя хоста",
+    "alternatives": "Полный callback в поле хоста",
+    "reason": "OnlyPlans использует перенаправление",
+    "consequences": "Redirect URI остаётся отдельным"
+  }
+]

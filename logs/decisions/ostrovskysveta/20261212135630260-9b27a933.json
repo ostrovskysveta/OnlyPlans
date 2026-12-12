@@ -1,0 +1,12 @@
+[
+  {
+    "ts": "2026-12-12T13:57:00.255Z",
+    "session_id": "20261212135630260-9b27a933",
+    "participant": "ostrovskysveta",
+    "context": "Пользователь просит отправить в Git без отдельной команды слияния",
+    "choice": "Публикация в codex/roadmap-stages-and-accounts",
+    "alternatives": "Прямая запись в main",
+    "reason": "Сохранить основной код до отдельного решения о слиянии",
+    "consequences": "Ветка доступна для проверки"
+  }
+]

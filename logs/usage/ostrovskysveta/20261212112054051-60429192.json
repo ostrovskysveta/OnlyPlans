@@ -1,0 +1,29 @@
+[
+  {
+    "ts": "2026-12-12T11:21:27.555Z",
+    "session_id": "20261212112054051-60429192",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Работа в Codex",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:21:27.735Z",
+    "session_id": "20261212112054051-60429192",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал проекта",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:21:27.903Z",
+    "session_id": "20261212112054051-60429192",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Git, Git Credential Manager, Node.js",
+    "purpose": "Проверка логина, синхронизация и журнал",
+    "version": "unknown"
+  }
+]

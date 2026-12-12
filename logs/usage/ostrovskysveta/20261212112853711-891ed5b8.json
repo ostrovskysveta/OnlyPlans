@@ -1,0 +1,38 @@
+[
+  {
+    "ts": "2026-12-12T11:29:03.020Z",
+    "session_id": "20261212112853711-891ed5b8",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал проекта",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:29:03.147Z",
+    "session_id": "20261212112853711-891ed5b8",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Анализ требований",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:29:03.293Z",
+    "session_id": "20261212112853711-891ed5b8",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "PowerShell, Git, Node.js, functions.exec",
+    "purpose": "Проверка участника, чтение репозитория и ведение журнала",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T11:29:49.442Z",
+    "session_id": "20261212112853711-891ed5b8",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "web.run",
+    "purpose": "Сверка документации Яндекса, стоимости подключения и OWASP",
+    "version": "unknown"
+  }
+]

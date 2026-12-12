@@ -159,3 +159,45 @@
 .demo::after, .demo + .legend::after { display: none }
 .demo .scroll { padding-bottom: 0 }
 .demo .contribution { display: block; white-space: nowrap; text-overflow: ellipsis; line-height: 34px }
+.labels button.plus {
+  top: 16px; right: 15px; width: 32px; height: 32px;
+  color: var(--muted); line-height: 32px;
+}
+.labels button.plus:hover, .first-initiative:hover, button.add-stage:hover {
+  background: #efe9fc; color: var(--accent);
+}
+.first-initiative { color: var(--purple); padding: 9px 12px; top: 93px }
+.initiative-name {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  max-width: min(154px,100%); text-align: left;
+  overflow: hidden; overflow-wrap: anywhere;
+}
+.initiative-name:hover { color: var(--purple) }
+.just-added { box-shadow: inset 3px 0 var(--purple) }
+:is(#initiative-dialog,#initiative-info) {
+  width: min(440px,100% - 24px); max-height: 92dvh; padding: 24px;
+  border: 1px solid var(--line); border-radius: 12px;
+  color: var(--ink); box-shadow: 0 16px 48px #30205624;
+}
+:is(#initiative-dialog,#initiative-info)::backdrop { background: #251a413b }
+:is(#initiative-dialog,#initiative-info) h2 { margin: 0; font: 600 18px/24px Inter; overflow-wrap: anywhere }
+#initiative-dialog form { display: flex; flex-direction: column; align-items: stretch; gap: 16px }
+#initiative-dialog label { display: block; font-size: 13px }
+#initiative-dialog :is(input,textarea) {
+  display: block; width: 100%; padding: 10px 12px; margin-top: 6px;
+  height: auto; font: 400 14px/20px Inter; color: var(--ink);
+  border: 1px solid #dcd7eb; border-radius: 7px; resize: vertical;
+}
+#initiative-dialog :is(input,textarea):focus { border-color: var(--accent); outline: none }
+#initiative-dialog span, #initiative-dialog p { margin: 0; color: var(--muted); font-weight: 400 }
+#initiative-dialog [role=alert]:empty { display: none }
+#initiative-dialog [role=alert] { color: #983721 }
+.initiative-actions { display: flex; justify-content: flex-end; gap: 10px; padding-top: 16px; border-top: 1px solid var(--line) }
+.initiative-actions button, #initiative-info button { height: 36px; padding-inline: 16px; border: 1px solid var(--line); color: var(--ink) }
+.initiative-actions [type=submit], #initiative-info button { background: var(--purple); color: white; border: 0 }
+.initiative-actions button:disabled { background: var(--soft); color: var(--muted); opacity: 1 }
+#initiative-info p { white-space: pre-wrap; overflow-wrap: anywhere; font: 400 14px/21px Inter; margin: 18px 0 24px }
+#initiative-info button { float: right }
+@media (max-width:680px) { .labels button.plus { right: 3px } }

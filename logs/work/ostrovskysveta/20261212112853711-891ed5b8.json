@@ -1,0 +1,165 @@
+{
+  "schema_version": 2,
+  "id": "20261212112853711-891ed5b8",
+  "participant": "ostrovskysveta",
+  "task": "Выбор простой и надёжной аутентификации для OnlyPlans",
+  "environment": "Codex / GPT-6",
+  "started_at": "2026-12-12T11:28:53.713Z",
+  "ended_at": "2026-12-12T11:30:08.000Z",
+  "status": "closed",
+  "duration_sec": 74,
+  "tokens": {
+    "source": "estimated",
+    "total": 13406,
+    "range_low": 11203,
+    "range_high": 23863,
+    "scope": "observed_text",
+    "method": "characters-v1",
+    "evidence": "Доступные тексты запросов, ответов и инструментов; кириллица / 1.7, остальные символы / 4. Скрытый и повторно переданный контекст может быть не учтён. Это не billing usage."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "Сопоставлены варианты входа и требования MVP, проверены источники. Подготовлена рекомендация, выбор зависит от условий ИТ. Реализация не выполнялась.",
+  "token_samples": [
+    {
+      "id": "docs",
+      "channel": "tool",
+      "chars": 7889,
+      "cyrillic_chars": 3436,
+      "other_chars": 4453,
+      "total": 3135,
+      "range_low": 2608,
+      "range_high": 5663
+    },
+    {
+      "id": "query",
+      "channel": "input",
+      "chars": 125,
+      "cyrillic_chars": 105,
+      "other_chars": 20,
+      "total": 67,
+      "range_low": 56,
+      "range_high": 115
+    },
+    {
+      "id": "update",
+      "channel": "output",
+      "chars": 139,
+      "cyrillic_chars": 93,
+      "other_chars": 46,
+      "total": 67,
+      "range_low": 55,
+      "range_high": 116
+    },
+    {
+      "id": "files",
+      "channel": "tool",
+      "chars": 574,
+      "cyrillic_chars": 0,
+      "other_chars": 574,
+      "total": 144,
+      "range_low": 114,
+      "range_high": 287
+    },
+    {
+      "id": "req",
+      "channel": "tool",
+      "chars": 4927,
+      "cyrillic_chars": 3565,
+      "other_chars": 1362,
+      "total": 2438,
+      "range_low": 2054,
+      "range_high": 4246
+    },
+    {
+      "id": "ba",
+      "channel": "tool",
+      "chars": 4676,
+      "cyrillic_chars": 3415,
+      "other_chars": 1261,
+      "total": 2325,
+      "range_low": 1959,
+      "range_high": 4046
+    },
+    {
+      "id": "more",
+      "channel": "tool",
+      "chars": 2448,
+      "cyrillic_chars": 1673,
+      "other_chars": 775,
+      "total": 1178,
+      "range_low": 991,
+      "range_high": 2061
+    },
+    {
+      "id": "w0",
+      "channel": "tool",
+      "chars": 1252,
+      "cyrillic_chars": 752,
+      "other_chars": 500,
+      "total": 568,
+      "range_low": 476,
+      "range_high": 1002
+    },
+    {
+      "id": "w1",
+      "channel": "tool",
+      "chars": 1252,
+      "cyrillic_chars": 789,
+      "other_chars": 463,
+      "total": 580,
+      "range_low": 487,
+      "range_high": 1021
+    },
+    {
+      "id": "w2",
+      "channel": "tool",
+      "chars": 1252,
+      "cyrillic_chars": 0,
+      "other_chars": 1252,
+      "total": 313,
+      "range_low": 250,
+      "range_high": 626
+    },
+    {
+      "id": "w3",
+      "channel": "tool",
+      "chars": 1252,
+      "cyrillic_chars": 603,
+      "other_chars": 649,
+      "total": 517,
+      "range_low": 431,
+      "range_high": 928
+    },
+    {
+      "id": "progress",
+      "channel": "output",
+      "chars": 250,
+      "cyrillic_chars": 204,
+      "other_chars": 46,
+      "total": 132,
+      "range_low": 111,
+      "range_high": 227
+    },
+    {
+      "id": "review",
+      "channel": "tool",
+      "chars": 3152,
+      "cyrillic_chars": 583,
+      "other_chars": 2569,
+      "total": 986,
+      "range_low": 805,
+      "range_high": 1868
+    },
+    {
+      "id": "final",
+      "channel": "output",
+      "chars": 1878,
+      "cyrillic_chars": 1436,
+      "other_chars": 442,
+      "total": 956,
+      "range_low": 806,
+      "range_high": 1657
+    }
+  ]
+}

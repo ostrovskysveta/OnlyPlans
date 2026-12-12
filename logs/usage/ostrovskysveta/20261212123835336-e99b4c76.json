@@ -1,0 +1,47 @@
+[
+  {
+    "ts": "2026-12-12T12:38:43.238Z",
+    "session_id": "20261212123835336-e99b4c76",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журнал проекта",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:38:43.378Z",
+    "session_id": "20261212123835336-e99b4c76",
+    "participant": "ostrovskysveta",
+    "kind": "skill",
+    "name": "imagegen",
+    "purpose": "Выбор работы с исходным SVG",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:39:30.024Z",
+    "session_id": "20261212123835336-e99b4c76",
+    "participant": "ostrovskysveta",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Codex",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:39:30.161Z",
+    "session_id": "20261212123835336-e99b4c76",
+    "participant": "ostrovskysveta",
+    "kind": "model",
+    "name": "GPT-6",
+    "purpose": "Рисунок жабки в SVG",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-12-12T12:39:30.309Z",
+    "session_id": "20261212123835336-e99b4c76",
+    "participant": "ostrovskysveta",
+    "kind": "tool",
+    "name": "functions.exec, PowerShell, System.Drawing, Node.js",
+    "purpose": "Экспорт и проверка миниатюр, журнал",
+    "version": "unknown"
+  }
+]
