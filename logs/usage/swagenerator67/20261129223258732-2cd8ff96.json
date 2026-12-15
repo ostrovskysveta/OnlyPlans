@@ -1,0 +1,38 @@
+[
+  {
+    "ts": "2026-11-29T22:34:40.199Z",
+    "session_id": "20261129223258732-2cd8ff96",
+    "participant": "swagenerator67",
+    "kind": "mode",
+    "name": "Default",
+    "purpose": "Рабочий режим",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-11-29T22:34:40.284Z",
+    "session_id": "20261129223258732-2cd8ff96",
+    "participant": "swagenerator67",
+    "kind": "skill",
+    "name": "project-journal",
+    "purpose": "Журналы проекта",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-11-29T22:34:40.389Z",
+    "session_id": "20261129223258732-2cd8ff96",
+    "participant": "swagenerator67",
+    "kind": "tool",
+    "name": "GitHub",
+    "purpose": "Ветки, исходные документы, pull request и проверка публикации",
+    "version": "unknown"
+  },
+  {
+    "ts": "2026-11-29T22:34:40.465Z",
+    "session_id": "20261129223258732-2cd8ff96",
+    "participant": "swagenerator67",
+    "kind": "tool",
+    "name": "Git",
+    "purpose": "Совмещение ветки исследования с main; проверка состава изменений",
+    "version": "unknown"
+  }
+]

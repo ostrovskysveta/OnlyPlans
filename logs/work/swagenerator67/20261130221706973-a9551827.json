@@ -1,0 +1,65 @@
+{
+  "schema_version": 2,
+  "id": "20261130221706973-a9551827",
+  "participant": "swagenerator67",
+  "task": "Переработать сравнительный обзор и выделить полезные механики и границы переноса кода",
+  "environment": "Codex / GPT-6",
+  "started_at": "2026-11-30T22:17:06.975Z",
+  "ended_at": "2026-11-30T22:18:37.045Z",
+  "status": "closed",
+  "duration_sec": 90,
+  "tokens": {
+    "source": "estimated",
+    "total": 501,
+    "range_low": 419,
+    "range_high": 878,
+    "scope": "observed_text",
+    "method": "characters-v1",
+    "evidence": "Доступные тексты запросов, ответов и инструментов; кириллица / 1.7, остальные символы / 4. Скрытый и повторно переданный контекст может быть не учтён. Это не billing usage."
+  },
+  "decisions_reviewed": true,
+  "capabilities_reviewed": true,
+  "result": "Пересмотрены семь профилей, прямое сравнение с внутренним продуктом и матрица переиспользования. Проверены обе версии и ссылки.",
+  "token_samples": [
+    {
+      "id": "request",
+      "channel": "input",
+      "chars": 296,
+      "cyrillic_chars": 215,
+      "other_chars": 81,
+      "total": 147,
+      "range_low": 123,
+      "range_high": 256
+    },
+    {
+      "id": "opening",
+      "channel": "output",
+      "chars": 267,
+      "cyrillic_chars": 206,
+      "other_chars": 61,
+      "total": 137,
+      "range_low": 115,
+      "range_high": 237
+    },
+    {
+      "id": "diff",
+      "channel": "tool",
+      "chars": 131,
+      "cyrillic_chars": 0,
+      "other_chars": 131,
+      "total": 33,
+      "range_low": 26,
+      "range_high": 66
+    },
+    {
+      "id": "answer",
+      "channel": "output",
+      "chars": 362,
+      "cyrillic_chars": 276,
+      "other_chars": 86,
+      "total": 184,
+      "range_low": 155,
+      "range_high": 319
+    }
+  ]
+}
